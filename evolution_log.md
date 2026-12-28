@@ -1,1 +1,29 @@
-IyBFdm9sdXRpb24gTG9nIOKAlCBzdmctdmVjdG9yLXJlYnVpbGTvvIjlrabkuaDkuI7ov5vljJbml6Xlv5fvvIkKCuinhOWIme+8muavj+asoeiwg+eUqOacrCBza2lsbCDliY3lhYjor7vmnKvlsL7mnIDov5EgMjAg5p2h77yb5q+P5qyh5Lqk5LuY5oiW5pS25Yiw55So5oi35Y+N6aaI5ZCO5oyJIFNLSUxMLm1kIOesrCA2IOiKgui/veWKoOiusOW9le+8jOW5tuaKiueos+Wumue7k+iuuuaPkOWNh+i/myBTS0lMTC5tZCAvIOS7o+eggSAvIOmVv+acn+iusOW/huOAggoKLS0tCgojIyAyMDI2LTEyLTI4IDIzOjU4IOKAlCB2MS4wLjAg5Yid5aeL5YyW77yI5LuO5Y+M6Z2i5p2/5bmz6KGM5a+554Wn5py65Yi25Zu+6L+t5Luj5o+Q54K877yJCgojIyMg6KKr55So5oi36K6k5Y+v55qE5qCH5p2G77yIS2VlcO+8iQotICoq5Y+M6Z2i5p2/5bmz6KGM5a+554Wn55+i6YeP5Zu+KirvvJrnlKjmiLfnoa7orqTmjIkgdjQg5pa55byP6L6T5Ye655+i6YeP5Zu+77yM5bm26KaB5rGC5Zu65YyW5Li654us56uLIHNraWxs44CCCiAgLSDnu5PmnoTvvJrkuIrkuIvkuKTlubPooYzpnaLmnb/vvIzljZXooYzkuLvlubIgYOaWnOS9k+WfuuWboOWQjSArIOiwg+iKgueureWktCDihpIg6IqC54K5IOKGkiDmjqjmlq3moIfms6gg4oaSIOWHoOS9leWbvuaghyDihpIg5Y+z5L6n5peg5qGG5Zub6KGM6K+05piOYOOAggogIC0g6Z2i5p2/6Ze06ZqU77yaKirnuq/nqbrnmb3vvIg5NnB477yJKirvvIzmsqHmnInku7vkvZXkuK3pl7Tnrq3lpLTvvIzkuZ/msqHmnInor7TmmI7lsI/ngbDlrZfjgIIKICAtIOefoumHj+aehOaIkO+8muaWh+Wtl++8iDI4IOS4quWOn+eUnyBgPHRleHQ+YO+8ieOAgeahhue6v+OAgeeureWktOOAgeWkqumYs+OAgeWFrei+ueW9ouWFqOmDqOecn+efoumHj++8m+S7heS4pOWkhOWkjeadguWGmeWunuaPkueUu+S4uue+veWMluW1jOWFpeeahOmrmOa4heWOn+eUu++8iGA8aW1hZ2U+YMOXMu+8ie+8jOS6pOS7mOaXtuWmguWunuivtOaYjuOAjOa3t+WQiOefoumHj+OAjeamguW/te+8jOeUqOaIt+eQhuino+W5tuaOpeWPl+OAggogIC0g55S75biD77yaYDIwMDDDlzExOTZgIOmAu+i+keWwuuWvuO+8jOS4iuS4i+WklueVmeeZveWdhyAyMHB477yMYERZPTYyNmDvvIxQTkcgNDAwMMOXMjM5MuOAggotICoq6Z2e6KaG55uW6L+t5Luj5pa55byPKirvvJrnlKjmiLfmmI7noa7or7TjgIzkuI3opoHopobnm5bkuYvliY3niYjmnKzjgI3ihpIg5Y+m5a2Y5paw54mI5pys5Y+35paH5Lu25ZCN5LiO54us56uL6ISa5pys77yM5ZOI5biM5pat6KiA5pen54mI5LiN5Y+Y77yM55So5oi36K6k5Y+v44CCCgojIyMg6KKr55So5oi35ZCm5Yaz55qE5pa55qGI77yIRHJvcCAmIFdoee+8iQoxLiAqKuWcqOmdouadv+mXtOmalOiHqumAoOWFseWQjOi+k+WFpeeuoei3ryoqIOKAlOKAlCDnlKjmiLfljp/or53vvJrjgIzmgaLlpI3kv67mlLnkuYvliY3nmoTmnLrliLblm77vvIzmnKzmrKHkv67mlLnkuI3ooYzjgI3jgIIKICAgLSDlkKblhrPngrnvvJrliKDmjonljp/lj4znrq3lpLTlkI7vvIzlnKjpl7TpmpTlt6bkvqfmlL7mnaHku7bog7blm4ogKyDlnIbngrkgKyDlkJHkuIov5ZCR5LiL5YiG5Y+J566t5aS0ICsg5Y+z5L6n5rOo6YeK44CCCiAgIC0g5b2S5Zug77ya5bem5L6n5aSa5Ye65LiA5Z2o6IO25ZuK5LiO5YiG5Y+J57q/6YCg5oiQKirlt6blj7PlpLHooaHjgIHnu4boioLnkJDnoo4qKu+8jOi/neiDjOaegeeugOWPguiAg+WbvueahOW5suWHgOavlOS+i++8m+eUqOaIt+imgeeahOaYr+OAjOeugOa0geWIoOeureWktOOAje+8jOS4jeaYr+OAjOeUqOabtOWkjeadgueahOeuoei3r+abv+S7o+eureWktOOAjeOAggogICAtIOWbuuWMluinhOWIme+8muS4jeimgeWcqOmdouadv+mXtOmameiHqumAoOWIhuWPiee6vy/msYfmtYHngrkv5p2h5Lu26IO25ZuK566h6Lev77yI6Zmk6Z2e55So5oi354K55ZCN6KaB6L+Z56eN5ouT5omR77yJ44CCCjIuICoq6Ze06ZqU6YeM55qE6Kej6YeK5oCn5bCP54Gw5a2XKiog4oCU4oCUIOeUqOaIt+WOn+ivne+8muOAjOS4remXtOmCo+ihjOWwj+eBsOWtl+S4jeeVmeOAjeOAggogICAtIOW9kuWboO+8mumdouadv+WGheW3suacieadoeS7tuagh+ivhu+8jOmineWkluino+mHiuaWh+Wtl+WGl+S9meOAggogICAtIOWbuuWMluinhOWIme+8muWIoOWFg+e0oOWQjuS8mOWFiOS/neaMgee6r+WHgOeVmeeZve+8jOS4jeaTheiHquihpeijhemlsOaAp+ivtOaYjuWPpe+8m+WmguacieWPr+mAieazqOmHiuWPquWcqOWbnuWkjemHjOaWh+Wtl+ivoumXru+8jOS4jeWFiOeUu+i/m+WbvumHjOOAggoKIyMjIOagueWboOWxgui/m+WMluWKqOS9nO+8iOacrOi9ruW3suWujOaIkO+8iQotIOWwhuWIhuaVo+WcqOacuuWItuWbvuaKgOiDveS4jumhueebruiEmuacrOmHjOeahOefoumHj+mHjeaehOe7j+mqjOaKveemu+S4uueLrOeriyBza2lsbO+8jOimhuebluacuuWItuWbvuS7peWklueahOWFtuS7luWbvueJh+i9rOefoumHj+WcuuaZr+OAggotIOWwhueisOaSnuWuoeiuoe+8iOWQqyBgYXZvaWRfdGV4dGAg5paH5a2X5Y6L5qGG5qOA5rWL77yJ44CB55S75biD6L6555WM5pat6KiA44CBUE5HIDJ4IOeyvuehruWwuuWvuOaWreiogOOAgeiHquWMheWQqyBiYXNlNjQg5bWM5YWl44CB55+i6YeP5a+56LGh6K6h5pWw5LiO5YGH55+i6YeP5oum5oiq44CB6ZiyIGB0YWxpY2Ag6K+v5Yik5YWo6YOo5rKJ5reA6L+bIGBzY3JpcHRzL3N2Z19yZWJ1aWxkX2xpYi5weWDvvIjku6PnoIHnuqfpmLLplJnvvInvvIzlubbnvJblhpkgYHNjcmlwdHMvc2VsZnRlc3QucHlgIOWunua1i+mAmui/h+OAggotIOWQjOatpeWGmeWFpeOAjOefoumHj+i+k+WHuui1sCBTVkcg6YeN5p6E5L+d55yf55+i6YeP5a+56LGh44CN44CM6Z2e6KaG55uW5Y6f5YiZ44CN5LiO44CM5oyB57ut5a2m5Lmg6L+b5YyW6Zet546v44CN6KeE5YiZ5Yiw6ZW/5pyf6K6w5b+G44CCCg==
+# Evolution Log — svg-vector-rebuild（学习与进化日志）
+
+规则：每次调用本 skill 前先读末尾最近 20 条；每次交付或收到用户反馈后按 SKILL.md 第 6 节追加记录，并把稳定结论提升进 SKILL.md / 代码 / 长期记忆。
+
+---
+
+## 2026-12-28 23:58 — v1.0.0 初始化（从双面板平行对照机制图迭代提炼）
+
+### 被用户认可的标杆（Keep）
+- **双面板平行对照矢量图**：用户确认按 v4 方式输出矢量图，并要求固化为独立 skill。
+  - 结构：上下两平行面板，单行主干 `斜体基因名 + 调节箭头 → 节点 → 推断标注 → 几何图标 → 右侧无框四行说明`。
+  - 面板间隔：**纯空白（96px）**，没有任何中间箭头，也没有说明小灰字。
+  - 矢量构成：文字（28 个原生 `<text>`）、框线、箭头、太阳、六边形全部真矢量；仅两处复杂写实插画为羽化嵌入的高清原画（`<image>`×2），交付时如实说明「混合矢量」概念，用户理解并接受。
+  - 画布：`2000×1196` 逻辑尺寸，上下外留白均 20px，`DY=626`，PNG 4000×2392。
+- **非覆盖迭代方式**：用户明确说「不要覆盖之前版本」→ 另存新版本号文件名与独立脚本，哈希断言旧版不变，用户认可。
+
+### 被用户否决的方案（Drop & Why）
+1. **在面板间隔自造共同输入管路** —— 用户原话：「恢复修改之前的机制图，本次修改不行」。
+   - 否决点：删掉原双箭头后，在间隔左侧放条件胶囊 + 圆点 + 向上/向下分叉箭头 + 右侧注释。
+   - 归因：左侧多出一坨胶囊与分叉线造成**左右失衡、细节琐碎**，违背极简参考图的干净比例；用户要的是「简洁删箭头」，不是「用更复杂的管路替代箭头」。
+   - 固化规则：不要在面板间隙自造分叉线/汇流点/条件胶囊管路（除非用户点名要这种拓扑）。
+2. **间隔里的解释性小灰字** —— 用户原话：「中间那行小灰字不留」。
+   - 归因：面板内已有条件标识，额外解释文字冗余。
+   - 固化规则：删元素后优先保持纯净留白，不擅自补装饰性说明句；如有可选注释只在回复里文字询问，不先画进图里。
+
+### 根因层进化动作（本轮已完成）
+- 将分散在机制图技能与项目脚本里的矢量重构经验抽离为独立 skill，覆盖机制图以外的其他图片转矢量场景。
+- 将碰撞审计（含 `avoid_text` 文字压框检测）、画布边界断言、PNG 2x 精确尺寸断言、自包含 base64 嵌入、矢量对象计数与假矢量拦截、防 `talic` 误判全部沉淀进 `scripts/svg_rebuild_lib.py`（代码级防错），并编写 `scripts/selftest.py` 实测通过。
+- 同步写入「矢量输出走 SVG 重构保真矢量对象」「非覆盖原则」与「持续学习进化闭环」规则到长期记忆。

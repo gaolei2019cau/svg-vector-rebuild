@@ -1,1 +1,350 @@
-IiIiUmV1c2FibGUgbGlicmFyeSBmb3IgVFJVRS12ZWN0b3IgU1ZHIHJlY29uc3RydWN0aW9uIChTVkcg55+i6YeP6YeN5p6EKS4KCkNvcmUgZ3VhcmFudGVlOgotIFRleHQgaXMgZW1pdHRlZCBhcyBuYXRpdmUgPHRleHQ+IHdpdGggcmVhbCBmb250LWZhbWlseSAvIGZvbnQtd2VpZ2h0IC8gZm9udC1zdHlsZSAoTkVWRVIgcmFzdGVyaXplZCwKICBORVZFUiB0cmFjZWQgaW50byBvdXRsaW5lIHBhdGhzLCBORVZFUiB3cmFwcGVkIHdob2xlLWNhbnZhcyA8aW1hZ2U+IGZha2UgU1ZHKS4KLSBGcmFtZXMsIHBhbmVscywgY2Fwc3VsZXMsIGFycm93cywgbGluZXMsIGdlb21ldHJpYyBpY29ucyBhcmUgbmF0aXZlIFNWRyBzaGFwZXMuCi0gQ29tcGxleCBhcnR3b3JrIChlLmcuIHBhaW50ZWQgZmxvd2VycykgbWF5IGJlIGZlYXRoZXItZXh0cmFjdGVkIGFuZCBlbWJlZGRlZCBhcyA8aW1hZ2U+OwogIGNhbGxlcnMgTVVTVCBkZWNsYXJlIHRoaXMgaG9uZXN0bHkgYXMgIm1peGVkL3BhcnRpYWwgdmVjdG9yIiBhbmQgcGFzcyBhbGxvd19pbWFnZXM9TiB0byB2ZXJpZnkoKS4KCkRlcGVuZGVuY2llczogUHl0aG9uIHN0ZGxpYiArIG51bXB5ICsgUGlsbG93OyBNaWNyb3NvZnQgRWRnZSAob3IgQ2hyb21lKSBmb3IgUE5HL1BERiBleHBvcnQuCiIiIgppbXBvcnQgYmFzZTY0CmltcG9ydCBodG1sCmltcG9ydCBtYXRoCmltcG9ydCBvcwppbXBvcnQgc2h1dGlsCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCB4bWwuZXRyZWUuRWxlbWVudFRyZWUgYXMgRVQKCmltcG9ydCBudW1weSBhcyBucApmcm9tIFBJTCBpbXBvcnQgSW1hZ2UsIEltYWdlRm9udAoKRk9OVF9QQVRIUyA9IHsKICAgIChGYWxzZSwgRmFsc2UpOiByIkM6XFdpbmRvd3NcRm9udHNcYXJpYWwudHRmIiwKICAgIChUcnVlLCBGYWxzZSk6IHIiQzpcV2luZG93c1xGb250c1xhcmlhbGJkLnR0ZiIsCiAgICAoRmFsc2UsIFRydWUpOiByIkM6XFdpbmRvd3NcRm9udHNcYXJpYWxpLnR0ZiIsCiAgICAoVHJ1ZSwgVHJ1ZSk6IHIiQzpcV2luZG93c1xGb250c1xhcmlhbGJpLnR0ZiIsCn0KCkVER0VfQ0FORElEQVRFUyA9IFsKICAgIHIiQzpcUHJvZ3JhbSBGaWxlcyAoeDg2KVxNaWNyb3NvZnRcRWRnZVxBcHBsaWNhdGlvblxtc2VkZ2UuZXhlIiwKICAgIHIiQzpcUHJvZ3JhbSBGaWxlc1xNaWNyb3NvZnRcRWRnZVxBcHBsaWNhdGlvblxtc2VkZ2UuZXhlIiwKICAgIHIiQzpcUHJvZ3JhbSBGaWxlc1xHb29nbGVcQ2hyb21lXEFwcGxpY2F0aW9uXGNocm9tZS5leGUiLAogICAgciJDOlxQcm9ncmFtIEZpbGVzICh4ODYpXEdvb2dsZVxDaHJvbWVcQXBwbGljYXRpb25cY2hyb21lLmV4ZSIsCl0KCgpkZWYgZmluZF9icm93c2VyKGV4cGxpY2l0PU5vbmUpOgogICAgaWYgZXhwbGljaXQgYW5kIG9zLnBhdGguZXhpc3RzKGV4cGxpY2l0KToKICAgICAgICByZXR1cm4gZXhwbGljaXQKICAgIGZvciBwIGluIEVER0VfQ0FORElEQVRFUzoKICAgICAgICBpZiBvcy5wYXRoLmV4aXN0cyhwKToKICAgICAgICAgICAgcmV0dXJuIHAKICAgIGZvciBuYW1lIGluICgibXNlZGdlIiwgImNocm9tZSIsICJjaHJvbWl1bSIpOgogICAgICAgIHcgPSBzaHV0aWwud2hpY2gobmFtZSkKICAgICAgICBpZiB3OgogICAgICAgICAgICByZXR1cm4gdwogICAgcmFpc2UgRmlsZU5vdEZvdW5kRXJyb3IoIk5vIEVkZ2UvQ2hyb21lIGJyb3dzZXIgZm91bmQgZm9yIGhlYWRsZXNzIFNWRyByZW5kZXJpbmcuIikKCgpkZWYgZXNjKHQpOgogICAgcmV0dXJuIGh0bWwuZXNjYXBlKHN0cih0KSwgcXVvdGU9RmFsc2UpCgoKZGVmIGV4dHJhY3RfZmVhdGhlcihzcmNfaW1nLCBib3gsIG91dF9wbmdfcGF0aCwgZmVhdGhlcj0xMCk6CiAgICAiIiJDcm9wIGNvbXBsZXggYXJ0d29yayBmcm9tIGEgYml0bWFwIHdpdGggYSBzbW9vdGggYWxwaGEgcmFtcCBvbiBhbGwgNCBlZGdlcy4KCiAgICBBcnR3b3JrIGludGVyaW9yIHBpeGVscyBhcmUgTkVWRVIgbW9kaWZpZWQuIFJldHVybnMgKHBuZ19wYXRoLCB3LCBoKS4KICAgIE5vdGU6IHRoZSBjYWxsZXIgc2hvdWxkIHBhc3MgYSBgYm94YCB0aGF0IGZ1bGx5IGVuY2xvc2VzIHRoZSBzdWJqZWN0IHdpdGggY2xlYW4gYmFja2dyb3VuZAogICAgbWFyZ2lucyBzbyBmZWF0aGVyaW5nIG9ubHkgZmFkZXMgdW5pZm9ybSBiYWNrZ3JvdW5kLCBuZXZlciB0aGUgc3ViamVjdCBpdHNlbGYuCiAgICAiIiIKICAgIGlmIGlzaW5zdGFuY2Uoc3JjX2ltZywgKHN0ciwgb3MuUGF0aExpa2UpKToKICAgICAgICBzcmNfaW1nID0gSW1hZ2Uub3BlbihzcmNfaW1nKS5jb252ZXJ0KCJSR0IiKQogICAgZWxzZToKICAgICAgICBzcmNfaW1nID0gc3JjX2ltZy5jb252ZXJ0KCJSR0IiKQogICAgY3JvcCA9IHNyY19pbWcuY3JvcCh0dXBsZShpbnQodikgZm9yIHYgaW4gYm94KSkuY29udmVydCgiUkdCQSIpCiAgICB3LCBoID0gY3JvcC5zaXplCiAgICBmZWF0aGVyID0gbWF4KDEsIGludChmZWF0aGVyKSkKICAgIHJhbXBfeCA9IG5wLm1pbmltdW0obnAubWluaW11bShucC5hcmFuZ2UodyksIG5wLmFyYW5nZSh3KVs6Oi0xXSkgLyBmZWF0aGVyLCAxLjApCiAgICByYW1wX3kgPSBucC5taW5pbXVtKG5wLm1pbmltdW0obnAuYXJhbmdlKGgpLCBucC5hcmFuZ2UoaClbOjotMV0pIC8gZmVhdGhlciwgMS4wKQogICAgYSA9IG5wLmFycmF5KGNyb3ApCiAgICBhWzosIDosIDNdID0gbnAubWluaW11bShhWzosIDosIDNdLCAobnAub3V0ZXIocmFtcF95LCByYW1wX3gpICogMjU1KS5hc3R5cGUobnAudWludDgpKQogICAgb3MubWFrZWRpcnMob3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChvdXRfcG5nX3BhdGgpKSwgZXhpc3Rfb2s9VHJ1ZSkKICAgIEltYWdlLmZyb21hcnJheShhLCAiUkdCQSIpLnNhdmUob3V0X3BuZ19wYXRoKQogICAgcmV0dXJuIG91dF9wbmdfcGF0aCwgdywgaAoKCmNsYXNzIFN2Z0NhbnZhczoKICAgICIiIkJ1aWxkcyBzZWxmLWNvbnRhaW5lZCBTVkcgKGVtYmVkZGVkIGltYWdlcyBhcmUgYmFzZTY0IGRhdGEgVVJJcykgd2l0aCB0ZXh0IGNvbGxpc2lvbiBhdWRpdC4iIiIKCiAgICBkZWYgX19pbml0X18oc2VsZiwgdywgaCwgYmc9IiNGRkZGRkYiLCBmb250X2ZhbWlseT0iQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIsCiAgICAgICAgICAgICAgICAgZm9udF9wYXRocz1Ob25lLCBkZWZhdWx0X2JvbGQ9VHJ1ZSk6CiAgICAgICAgc2VsZi5XLCBzZWxmLkggPSBpbnQocm91bmQodykpLCBpbnQocm91bmQoaCkpCiAgICAgICAgc2VsZi5iZyA9IGJnCiAgICAgICAgc2VsZi5mb250X2ZhbWlseSA9IGZvbnRfZmFtaWx5CiAgICAgICAgc2VsZi5mb250X3BhdGhzID0gZGljdChGT05UX1BBVEhTKQogICAgICAgIGlmIGZvbnRfcGF0aHM6CiAgICAgICAgICAgIHNlbGYuZm9udF9wYXRocy51cGRhdGUoZm9udF9wYXRocykKICAgICAgICBzZWxmLmRlZmF1bHRfYm9sZCA9IGRlZmF1bHRfYm9sZAogICAgICAgIHNlbGYuUyA9IFtdCiAgICAgICAgc2VsZi5ib3hlcyA9IFtdICAgICAgICAgICAjIHRleHQgYm91bmRpbmcgYm94ZXMgKHRhZywgeDAsIHkwLCB4MSwgeTEpCiAgICAgICAgc2VsZi5zaGFwZXMgPSBbXSAgICAgICAgICAjIGF2b2lkLWNvbGxpc2lvbiBzaGFwZSByZWN0cyAodGFnLCB4MCwgeTAsIHgxLCB5MSkKICAgICAgICBzZWxmLmV4cGVjdGVkX2ltYWdlcyA9IDAKICAgICAgICBzZWxmLl9mYyA9IHt9CgogICAgZGVmIF9mb250KHNlbGYsIHN6LCBpdGFsaWM9RmFsc2UsIGJvbGQ9Tm9uZSk6CiAgICAgICAgYiA9IHNlbGYuZGVmYXVsdF9ib2xkIGlmIGJvbGQgaXMgTm9uZSBlbHNlIGJvbGQKICAgICAgICBrZXkgPSAoaW50KHJvdW5kKHN6KSksIGJvb2woaXRhbGljKSwgYm9vbChiKSkKICAgICAgICBpZiBrZXkgbm90IGluIHNlbGYuX2ZjOgogICAgICAgICAgICBmcCA9IHNlbGYuZm9udF9wYXRocy5nZXQoKGJvb2woYiksIGJvb2woaXRhbGljKSkpIG9yIEZPTlRfUEFUSFNbKGJvb2woYiksIGJvb2woaXRhbGljKSldCiAgICAgICAgICAgIHNlbGYuX2ZjW2tleV0gPSBJbWFnZUZvbnQudHJ1ZXR5cGUoZnAsIGtleVswXSkKICAgICAgICByZXR1cm4gc2VsZi5fZmNba2V5XQoKICAgIGRlZiB0ZXh0X3dpZHRoKHNlbGYsIHQsIHN6LCBpdGFsaWM9RmFsc2UsIGJvbGQ9Tm9uZSk6CiAgICAgICAgYmIgPSBzZWxmLl9mb250KHN6LCBpdGFsaWMsIGJvbGQpLmdldGJib3godCkKICAgICAgICByZXR1cm4gYmJbMl0gLSBiYlswXQoKICAgICMgLS0tLS0tLS0tLS0tLS0tLSBQcmltaXRpdmVzIC0tLS0tLS0tLS0tLS0tLS0KICAgIGRlZiByZWN0KHNlbGYsIHgsIHksIHcsIGgsIHJ4PTAsIGZpbGw9IiNGRkZGRkYiLCBzdHJva2U9Tm9uZSwgc3c9MywgdGFnPSIiLCBhdm9pZF90ZXh0PUZhbHNlKToKICAgICAgICBzdCA9IGYnIHN0cm9rZT0ie3N0cm9rZX0iIHN0cm9rZS13aWR0aD0ie3N3fSInIGlmIHN0cm9rZSBlbHNlICIiCiAgICAgICAgc2VsZi5TLmFwcGVuZChmJzxyZWN0IHg9Int4fSIgeT0ie3l9IiB3aWR0aD0ie3d9IiBoZWlnaHQ9IntofSIgcng9IntyeH0iIGZpbGw9IntmaWxsfSJ7c3R9Lz4nKQogICAgICAgIGlmIGF2b2lkX3RleHQ6CiAgICAgICAgICAgIHNlbGYuc2hhcGVzLmFwcGVuZCgodGFnIG9yICJyZWN0IiwgKHgsIHksIHggKyB3LCB5ICsgaCkpKQoKICAgIGRlZiBjaXJjbGUoc2VsZiwgY3gsIGN5LCByLCBmaWxsLCBzdHJva2U9Tm9uZSwgc3c9Mik6CiAgICAgICAgc3QgPSBmJyBzdHJva2U9IntzdHJva2V9IiBzdHJva2Utd2lkdGg9Intzd30iJyBpZiBzdHJva2UgZWxzZSAiIgogICAgICAgIHNlbGYuUy5hcHBlbmQoZic8Y2lyY2xlIGN4PSJ7Y3h9IiBjeT0ie2N5fSIgcj0ie3J9IiBmaWxsPSJ7ZmlsbH0ie3N0fS8+JykKCiAgICBkZWYgbGluZShzZWxmLCB4MSwgeTEsIHgyLCB5MiwgY29sLCBzdz0zLCBkYXNoPU5vbmUsIGNhcD0iYnV0dCIpOgogICAgICAgIGRhID0gZicgc3Ryb2tlLWRhc2hhcnJheT0ie2Rhc2h9IicgaWYgZGFzaCBlbHNlICIiCiAgICAgICAgc2VsZi5TLmFwcGVuZChmJzxsaW5lIHgxPSJ7eDF9IiB5MT0ie3kxfSIgeDI9Int4Mn0iIHkyPSJ7eTJ9IiBzdHJva2U9Intjb2x9IiAnCiAgICAgICAgICAgICAgICAgICAgICBmJ3N0cm9rZS13aWR0aD0ie3N3fSIgc3Ryb2tlLWxpbmVjYXA9IntjYXB9IntkYX0vPicpCgogICAgZGVmIHBvbHkoc2VsZiwgcHRzLCBmaWxsKToKICAgICAgICBzZWxmLlMuYXBwZW5kKCc8cG9seWdvbiBwb2ludHM9IicgKyAiICIuam9pbihmInt4fSx7eX0iIGZvciB4LCB5IGluIHB0cykgKyBmJyIgZmlsbD0ie2ZpbGx9Ii8+JykKCiAgICBkZWYgYXJyb3coc2VsZiwgeDAsIHkwLCB4MSwgeTEsIGNvbCwgbHc9NSwgaGVhZD0xNywgaGFsZl9oPTExLCBkYXNoZWQ9RmFsc2UsIGRhc2g9IjE1LDExIik6CiAgICAgICAgIiIiU3RyYWlnaHQgYXJyb3cgYWxvbmcgYW55IGFuZ2xlIChob3Jpem9udGFsL3ZlcnRpY2FsL2RpYWdvbmFsKSB3aXRoIGNsZWFuIHRyaWFuZ3VsYXIgaGVhZC4iIiIKICAgICAgICBkeCwgZHkgPSB4MSAtIHgwLCB5MSAtIHkwCiAgICAgICAgTCA9IG1hdGguaHlwb3QoZHgsIGR5KQogICAgICAgIGlmIEwgPCAxZS02OgogICAgICAgICAgICByZXR1cm4KICAgICAgICB1eCwgdXkgPSBkeCAvIEwsIGR5IC8gTAogICAgICAgIHB4LCBweSA9IC11eSwgdXgKICAgICAgICBieCwgYnkgPSB4MSAtIHV4ICogaGVhZCwgeTEgLSB1eSAqIGhlYWQKICAgICAgICBzZWxmLmxpbmUoeDAsIHkwLCBieCArIHV4ICogMiwgYnkgKyB1eSAqIDIsIGNvbCwgbHcsIGRhc2ggaWYgZGFzaGVkIGVsc2UgTm9uZSkKICAgICAgICBzZWxmLnBvbHkoWyhieCArIHB4ICogaGFsZl9oLCBieSArIHB5ICogaGFsZl9oKSwKICAgICAgICAgICAgICAgICAgIChieCAtIHB4ICogaGFsZl9oLCBieSAtIHB5ICogaGFsZl9oKSwgKHgxLCB5MSldLCBjb2wpCgogICAgZGVmIGFycm93X2goc2VsZiwgeDAsIHgxLCB5LCBjb2wsIGRhc2hlZD1GYWxzZSwgbHc9NSwgZGFzaD0iMTUsMTEiKToKICAgICAgICBzZWxmLmFycm93KHgwLCB5LCB4MSwgeSwgY29sLCBsdz1sdywgZGFzaGVkPWRhc2hlZCwgZGFzaD1kYXNoKQoKICAgIGRlZiB0cmlfaGV4KHNlbGYsIGN4LCBjeSwgciwgZmlsbCwgZWRnZSwgaW5uZXIsIHN3X2VkZ2U9My41LCBzd19pbm5lcj0xLjgpOgogICAgICAgICIiIlRyaXBsZS1oZXhhZ29uIGNsdXN0ZXIuIFRydWUgdG9wIHZlcnRleCA9IGN5IC0gMipyLCB0cnVlIGJvdHRvbSA9IGN5ICsgMS41KnIuIiIiCiAgICAgICAgY2VudGVycyA9IFsoY3ggLSAxLjczMjA1MDggKiByIC8gMiwgY3kgKyAwLjUgKiByKSwKICAgICAgICAgICAgICAgICAgIChjeCArIDEuNzMyMDUwOCAqIHIgLyAyLCBjeSArIDAuNSAqIHIpLCAoY3gsIGN5IC0gcildCiAgICAgICAgYW5ncyA9ICgtOTAsIC0zMCwgMzAsIDkwLCAxNTAsIDIxMCkKICAgICAgICBmb3IgaHgsIGh5IGluIGNlbnRlcnM6CiAgICAgICAgICAgIHB0cyA9IFsoaHggKyByICogbWF0aC5jb3MobWF0aC5yYWRpYW5zKGEpKSwgaHkgKyByICogbWF0aC5zaW4obWF0aC5yYWRpYW5zKGEpKSkgZm9yIGEgaW4gYW5nc10KICAgICAgICAgICAgc2VsZi5wb2x5KHB0cywgZmlsbCkKICAgICAgICBmb3IgaHgsIGh5IGluIGNlbnRlcnM6CiAgICAgICAgICAgIGZvciByciwgY29sLCBzdyBpbiAoKHIsIGVkZ2UsIHN3X2VkZ2UpLCAociAqIDAuNzQsIGlubmVyLCBzd19pbm5lcikpOgogICAgICAgICAgICAgICAgcHRzID0gWyhoeCArIHJyICogbWF0aC5jb3MobWF0aC5yYWRpYW5zKGEpKSwgaHkgKyByciAqIG1hdGguc2luKG1hdGgucmFkaWFucyhhKSkpCiAgICAgICAgICAgICAgICAgICAgICAgZm9yIGEgaW4gYW5ncyArICgtOTAsKV0KICAgICAgICAgICAgICAgIHNlbGYuUy5hcHBlbmQoZic8cGF0aCBkPSJNJyArICIgTCIuam9pbihmInt4Oi4xZn0se3k6LjFmfSIgZm9yIHgsIHkgaW4gcHRzKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICArIGYnIiBmaWxsPSJub25lIiBzdHJva2U9Intjb2x9IiBzdHJva2Utd2lkdGg9Intzd30iIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4nKQoKICAgIEBzdGF0aWNtZXRob2QKICAgIGRlZiB0cmlfaGV4X3RydWVfYm91bmRzKGN4LCBjeV9wYXJhbSwgcik6CiAgICAgICAgdG9wLCBib3QgPSBjeV9wYXJhbSAtIDIgKiByLCBjeV9wYXJhbSArIDEuNSAqIHIKICAgICAgICByZXR1cm4geyJ0b3AiOiB0b3AsICJib3R0b20iOiBib3QsICJsZWZ0IjogY3ggLSAxLjczMjA1MDggKiByLAogICAgICAgICAgICAgICAgInJpZ2h0IjogY3ggKyAxLjczMjA1MDggKiByLCAidHJ1ZV9jZW50ZXJfeSI6ICh0b3AgKyBib3QpIC8gMn0KCiAgICBkZWYgdmVjdG9yX3N1bihzZWxmLCBjeCwgY3ksIHI9MjUsIGJvZHk9IiNGN0MzMzEiLCBlZGdlPSIjRThBMzE3IiwgcmF5PSIjRjRCNDFBIik6CiAgICAgICAgZm9yIGkgaW4gcmFuZ2UoMTIpOgogICAgICAgICAgICBhID0gaSAqIDIgKiBtYXRoLnBpIC8gMTIKICAgICAgICAgICAgc2VsZi5saW5lKGN4ICsgKHIgKyA3KSAqIG1hdGguY29zKGEpLCBjeSArIChyICsgNykgKiBtYXRoLnNpbihhKSwKICAgICAgICAgICAgICAgICAgICAgIGN4ICsgKHIgKyAxNykgKiBtYXRoLmNvcyhhKSwgY3kgKyAociArIDE3KSAqIG1hdGguc2luKGEpLCByYXksIDQuNSkKICAgICAgICBzZWxmLmNpcmNsZShjeCwgY3ksIHIsIGJvZHksIGVkZ2UsIDIpCgogICAgIyAtLS0tLS0tLS0tLS0tLS0tIFJpY2ggdGV4dCAobWl4ZWQgaXRhbGljIGdlbmUgKyB1cHJpZ2h0IHN5bWJvbHMpIC0tLS0tLS0tLS0tLS0tLS0KICAgIGRlZiByaWNoKHNlbGYsIHgsIGN5LCBwYXJ0cywgYW5jaG9yPSJtaWRkbGUiLCB0YWc9IiIsIG1heF93PU5vbmUsIG1pbl9zej0xNiwKICAgICAgICAgICAgIGJvbGQ9Tm9uZSwgZm9udF93ZWlnaHQ9Tm9uZSk6CiAgICAgICAgIiIicGFydHM6IGxpc3Qgb2YgKHR4dCwgaXRhbGljLCBzaXplLCBjb2xvcikgb3IgKHR4dCwgaXRhbGljLCBzaXplLCBjb2xvciwgYm9sZF9vdmVycmlkZSkuCgogICAgICAgIE1lYXN1cmVzIFJFQUwgZ2x5cGggYWR2YW5jZSB2aWEgUElMIGZvbnQgbWV0cmljcyBiZWZvcmUgZW1pdHRpbmcgPHRleHQ+LgogICAgICAgIEF1dG9tYXRpY2FsbHkgc2hyaW5rcyB1bmlmb3JtbHkgd2hlbiBtYXhfdyBpcyBnaXZlbi4gUmVnaXN0ZXJzIGJib3ggZm9yIG92ZXJsYXAgYXVkaXQuCiAgICAgICAgIiIiCiAgICAgICAgYl9kZWZhdWx0ID0gc2VsZi5kZWZhdWx0X2JvbGQgaWYgYm9sZCBpcyBOb25lIGVsc2UgYm9sZAogICAgICAgIGl0ZW1zID0gW10KICAgICAgICBmb3IgcCBpbiBwYXJ0czoKICAgICAgICAgICAgdCwgaXQsIHN6LCBjb2wgPSBwWzBdLCBib29sKHBbMV0pLCBmbG9hdChwWzJdKSwgcFszXQogICAgICAgICAgICBiID0gYl9kZWZhdWx0IGlmIGxlbihwKSA8IDUgZWxzZSBib29sKHBbNF0pCiAgICAgICAgICAgIGl0ZW1zLmFwcGVuZChbdCwgaXQsIHN6LCBjb2wsIGJdKQogICAgICAgIGlmIG1heF93OgogICAgICAgICAgICBkZWYgdG90X3coKToKICAgICAgICAgICAgICAgIHJldHVybiBzdW0oc2VsZi50ZXh0X3dpZHRoKHQsIGludChyb3VuZChzeikpLCBpdCwgYikgZm9yIHQsIGl0LCBzeiwgXywgYiBpbiBpdGVtcykKICAgICAgICAgICAgZ3VhcmQgPSAwCiAgICAgICAgICAgIHdoaWxlIHRvdF93KCkgPiBtYXhfdyBhbmQgbWluKGlbMl0gZm9yIGkgaW4gaXRlbXMpID4gbWluX3N6IGFuZCBndWFyZCA8IDIwMDoKICAgICAgICAgICAgICAgIGZvciBpdF9pdGVtIGluIGl0ZW1zOgogICAgICAgICAgICAgICAgICAgIGl0X2l0ZW1bMl0gLT0gMC41CiAgICAgICAgICAgICAgICBndWFyZCArPSAxCiAgICAgICAgd3MgPSBbc2VsZi50ZXh0X3dpZHRoKHQsIGludChyb3VuZChzeikpLCBpdCwgYikgZm9yIHQsIGl0LCBzeiwgXywgYiBpbiBpdGVtc10KICAgICAgICB0b3QgPSBzdW0od3MpCiAgICAgICAgeDAgPSAoeCAtIHRvdCAvIDIpIGlmIGFuY2hvciA9PSAibWlkZGxlIiBlbHNlICh4IGlmIGFuY2hvciA9PSAic3RhcnQiIGVsc2UgeCAtIHRvdCkKICAgICAgICBtYXhfc3ogPSBtYXgoaVsyXSBmb3IgaSBpbiBpdGVtcykKICAgICAgICBiYXNlbGluZSA9IGN5ICsgbWF4X3N6ICogMC4zNQogICAgICAgIHNwYW5zID0gW10KICAgICAgICBmb3IgdCwgaXQsIHN6LCBjb2wsIGIgaW4gaXRlbXM6CiAgICAgICAgICAgIHN0ID0gJyBmb250LXN0eWxlPSJpdGFsaWMiJyBpZiBpdCBlbHNlICIiCiAgICAgICAgICAgIGZ3ID0gZm9udF93ZWlnaHQgb3IgKCJib2xkIiBpZiBiIGVsc2UgIm5vcm1hbCIpCiAgICAgICAgICAgIHNwYW5zLmFwcGVuZChmJzx0c3BhbiBmb250LXNpemU9IntzejouMWZ9IiBmb250LXdlaWdodD0ie2Z3fSIgZmlsbD0ie2NvbH0ie3N0fT57ZXNjKHQpfTwvdHNwYW4+JykKICAgICAgICBmd19hbGwgPSBmb250X3dlaWdodCBvciAoImJvbGQiIGlmIGJfZGVmYXVsdCBlbHNlICJub3JtYWwiKQogICAgICAgIHNlbGYuUy5hcHBlbmQoZic8dGV4dCB4PSJ7eDA6LjJmfSIgeT0ie2Jhc2VsaW5lOi4yZn0iIGZvbnQtZmFtaWx5PSJ7c2VsZi5mb250X2ZhbWlseX0iICcKICAgICAgICAgICAgICAgICAgICAgIGYnZm9udC13ZWlnaHQ9Intmd19hbGx9Ij57IiIuam9pbihzcGFucyl9PC90ZXh0PicpCiAgICAgICAgc2VsZi5ib3hlcy5hcHBlbmQoKHRhZyBvciBmInRleHRfe2xlbihzZWxmLmJveGVzKX0iLAogICAgICAgICAgICAgICAgICAgICAgICAgICAoeDAsIGN5IC0gbWF4X3N6ICogMC41NiwgeDAgKyB0b3QsIGN5ICsgbWF4X3N6ICogMC4zNikpKQogICAgICAgIHJldHVybiAoeDAsIGN5IC0gbWF4X3N6ICogMC41NiwgeDAgKyB0b3QsIGN5ICsgbWF4X3N6ICogMC4zNikKCiAgICAjIC0tLS0tLS0tLS0tLS0tLS0gSW1hZ2VzIChPTkxZIGZvciBjb21wbGV4IGFydHdvcmsgZXhwbGljaXRseSBhbGxvd2VkKSAtLS0tLS0tLS0tLS0tLS0tCiAgICBkZWYgYWRkX2ltYWdlX3BuZyhzZWxmLCBwbmdfcGF0aCwgeCwgeSwgdz1Ob25lLCBoPU5vbmUsIHN0cmV0Y2g9RmFsc2UpOgogICAgICAgIHJhdyA9IG9wZW4ocG5nX3BhdGgsICJyYiIpLnJlYWQoKQogICAgICAgIHVyaSA9ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsIiArIGJhc2U2NC5iNjRlbmNvZGUocmF3KS5kZWNvZGUoImFzY2lpIikKICAgICAgICBpbSA9IEltYWdlLm9wZW4ocG5nX3BhdGgpCiAgICAgICAgcHcsIHBoID0gaW0uc2l6ZQogICAgICAgIGlmIHcgaXMgTm9uZSBhbmQgaCBpcyBOb25lOgogICAgICAgICAgICB3LCBoID0gcHcsIHBoCiAgICAgICAgZWxpZiB3IGlzIE5vbmU6CiAgICAgICAgICAgIHcgPSBwdyAqIGggLyBwaAogICAgICAgIGVsaWYgaCBpcyBOb25lOgogICAgICAgICAgICBoID0gcGggKiB3IC8gcHcKICAgICAgICBwYXIgPSAibm9uZSIgaWYgc3RyZXRjaCBlbHNlICJ4TWlkWU1pZCBtZWV0IgogICAgICAgIHNlbGYuUy5hcHBlbmQoZic8aW1hZ2UgaHJlZj0ie3VyaX0iIHg9Int4Oi4xZn0iIHk9Int5Oi4xZn0iIHdpZHRoPSJ7dzouMWZ9IiBoZWlnaHQ9IntoOi4xZn0iICcKICAgICAgICAgICAgICAgICAgICAgIGYncHJlc2VydmVBc3BlY3RSYXRpbz0ie3Bhcn0iLz4nKQogICAgICAgIHNlbGYuZXhwZWN0ZWRfaW1hZ2VzICs9IDEKCiAgICBkZWYgcmF3X3N2ZyhzZWxmLCBzdmdfZnJhZ21lbnQpOgogICAgICAgICIiIkluc2VydCB0cnVzdGVkIGN1c3RvbSB2ZWN0b3IgbWFya3VwIChlLmcuIDxwYXRoPiBmcm9tIHZlY3RvciBkcmF3aW5nKS4iIiIKICAgICAgICBzZWxmLlMuYXBwZW5kKHN2Z19mcmFnbWVudCkKCiAgICAjIC0tLS0tLS0tLS0tLS0tLS0gQXVkaXQgJiBleHBvcnQgLS0tLS0tLS0tLS0tLS0tLQogICAgZGVmIGF1ZGl0KHNlbGYsIHRvbD0yLCBtYXJnaW49MTAsIHJhaXNlX29uX2Vycm9yPVRydWUpOgogICAgICAgIGVycnMgPSBbXQogICAgICAgIGZvciBpIGluIHJhbmdlKGxlbihzZWxmLmJveGVzKSk6CiAgICAgICAgICAgIHQxLCBiMSA9IHNlbGYuYm94ZXNbaV0KICAgICAgICAgICAgZm9yIGogaW4gcmFuZ2UoaSArIDEsIGxlbihzZWxmLmJveGVzKSk6CiAgICAgICAgICAgICAgICB0MiwgYjIgPSBzZWxmLmJveGVzW2pdCiAgICAgICAgICAgICAgICBpeCA9IG1pbihiMVsyXSwgYjJbMl0pIC0gbWF4KGIxWzBdLCBiMlswXSkKICAgICAgICAgICAgICAgIGl5ID0gbWluKGIxWzNdLCBiMlszXSkgLSBtYXgoYjFbMV0sIGIyWzFdKQogICAgICAgICAgICAgICAgaWYgaXggPiB0b2wgYW5kIGl5ID4gdG9sOgogICAgICAgICAgICAgICAgICAgIGVycnMuYXBwZW5kKGYidGV4dC10ZXh0IG92ZXJsYXA6IHt0MX0gdnMge3QyfSIpCiAgICAgICAgZm9yIHQsIGIgaW4gc2VsZi5ib3hlczoKICAgICAgICAgICAgaWYgYlswXSA8IG1hcmdpbiBvciBiWzJdID4gc2VsZi5XIC0gbWFyZ2luIG9yIGJbMV0gPCBtYXJnaW4gb3IgYlszXSA+IHNlbGYuSCAtIG1hcmdpbjoKICAgICAgICAgICAgICAgIGVycnMuYXBwZW5kKGYib3V0LW9mLWNhbnZhcyB0ZXh0OiB7dH0ge3R1cGxlKHJvdW5kKHYsMSkgZm9yIHYgaW4gYil9IikKICAgICAgICAgICAgZm9yIHN0LCBzYiBpbiBzZWxmLnNoYXBlczoKICAgICAgICAgICAgICAgIGl4ID0gbWluKGJbMl0sIHNiWzJdKSAtIG1heChiWzBdLCBzYlswXSkKICAgICAgICAgICAgICAgIGl5ID0gbWluKGJbM10sIHNiWzNdKSAtIG1heChiWzFdLCBzYlsxXSkKICAgICAgICAgICAgICAgIGlmIGl4ID4gdG9sIGFuZCBpeSA+IHRvbDoKICAgICAgICAgICAgICAgICAgICBlcnJzLmFwcGVuZChmInRleHQtc2hhcGUgb3ZlcmxhcDoge3R9IGhpdHMge3N0fSIpCiAgICAgICAgaWYgZXJycyBhbmQgcmFpc2Vfb25fZXJyb3I6CiAgICAgICAgICAgIHJhaXNlIFJ1bnRpbWVFcnJvcigiU1ZHIGxheW91dCBhdWRpdCBGQUlMRUQ6XG4gICIgKyAiXG4gICIuam9pbihlcnJzKSkKICAgICAgICByZXR1cm4gZXJycwoKICAgIGRlZiBzdmdfc3RyaW5nKHNlbGYpOgogICAgICAgIHJldHVybiAoJzw/eG1sIHZlcnNpb249IjEuMCIgZW5jb2Rpbmc9IlVURi04Ij8+XG4nCiAgICAgICAgICAgICAgICBmJzxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0ie3NlbGYuV30iIGhlaWdodD0ie3NlbGYuSH0iICcKICAgICAgICAgICAgICAgIGYndmlld0JveD0iMCAwIHtzZWxmLld9IHtzZWxmLkh9Ij5cbicKICAgICAgICAgICAgICAgIGYnPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0ie3NlbGYuYmd9Ii8+XG4nCiAgICAgICAgICAgICAgICArICJcbiIuam9pbihzZWxmLlMpICsgIlxuPC9zdmc+XG4iKQoKICAgIGRlZiBzYXZlKHNlbGYsIHN2Z19wYXRoLCBhdWRpdD1UcnVlKToKICAgICAgICBpZiBhdWRpdDoKICAgICAgICAgICAgc2VsZi5hdWRpdChyYWlzZV9vbl9lcnJvcj1UcnVlKQogICAgICAgIG9zLm1ha2VkaXJzKG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoc3ZnX3BhdGgpKSwgZXhpc3Rfb2s9VHJ1ZSkKICAgICAgICBvcGVuKHN2Z19wYXRoLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKHNlbGYuc3ZnX3N0cmluZygpKQogICAgICAgIHJldHVybiBzdmdfcGF0aAoKCmRlZiByZW5kZXJfc3ZnKHN2Z19wYXRoLCBvdXRfc3RlbT1Ob25lLCBzY2FsZT0yLCBtYWtlX3BkZj1UcnVlLCBtYWtlX3BuZz1UcnVlLCBicm93c2VyPU5vbmUpOgogICAgIiIiUmVuZGVyIHNlbGYtY29udGFpbmVkIFNWRyB0byAyeCBQTkcgKGV4YWN0IHNpemUgYXNzZXJ0ZWQpIGFuZCBib3JkZXJsZXNzIHZlY3RvciBQREYuCgogICAgUERGIGV4cG9ydCBwcmVzZXJ2ZXMgPHRleHQ+IGFzIGVtYmVkZGVkLWZvbnQgdGV4dCBhbmQgc2hhcGVzIGFzIHZlY3RvcnM7IGVtYmVkZGVkIHJhc3RlcgogICAgPGltYWdlPiBhcnR3b3JrIHN0YXlzIHJhc3RlciAobWl4ZWQgdmVjdG9yKS4gUmV0dXJucyBkaWN0IG9mIG91dHB1dCBwYXRocy4KICAgICIiIgogICAgYnJvd3NlciA9IGZpbmRfYnJvd3Nlcihicm93c2VyKQogICAgdHJlZSA9IEVULnBhcnNlKHN2Z19wYXRoKQogICAgcm9vdCA9IHRyZWUuZ2V0cm9vdCgpCiAgICBXID0gaW50KHJvdW5kKGZsb2F0KHJvb3QuYXR0cmliWyJ3aWR0aCJdKSkpCiAgICBIID0gaW50KHJvdW5kKGZsb2F0KHJvb3QuYXR0cmliWyJoZWlnaHQiXSkpKQogICAgb3V0X3N0ZW0gPSBvdXRfc3RlbSBvciBvcy5wYXRoLnNwbGl0ZXh0KHN2Z19wYXRoKVswXQogICAgc3ZnX3VybCA9ICJmaWxlOi8vLyIgKyBvcy5wYXRoLmFic3BhdGgoc3ZnX3BhdGgpLnJlcGxhY2UoIlxcIiwgIi8iKQogICAgcmVzID0ge30KICAgIGlmIG1ha2VfcG5nOgogICAgICAgIHBuZyA9IG91dF9zdGVtICsgIi5wbmciCiAgICAgICAgc3VicHJvY2Vzcy5ydW4oW2Jyb3dzZXIsICItLWhlYWRsZXNzIiwgIi0tZGlzYWJsZS1ncHUiLCAiLS1uby1zYW5kYm94IiwgIi0taGlkZS1zY3JvbGxiYXJzIiwKICAgICAgICAgICAgICAgICAgICAgICAgZiItLWZvcmNlLWRldmljZS1zY2FsZS1mYWN0b3I9e3NjYWxlfSIsIGYiLS13aW5kb3ctc2l6ZT17V30se0h9IiwKICAgICAgICAgICAgICAgICAgICAgICAgZiItLXNjcmVlbnNob3Q9e3BuZ30iLCBzdmdfdXJsXSwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGltZW91dD0xMjApCiAgICAgICAgZ290ID0gSW1hZ2Uub3BlbihwbmcpLnNpemUKICAgICAgICBhc3NlcnQgZ290ID09IChXICogc2NhbGUsIEggKiBzY2FsZSksIGYiUE5HIHNpemUgbWlzbWF0Y2g6IGdvdCB7Z290fSwgZXhwZWN0ZWQgeyhXKnNjYWxlLCBIKnNjYWxlKX0iCiAgICAgICAgcmVzWyJwbmciXSA9IHBuZwogICAgaWYgbWFrZV9wZGY6CiAgICAgICAgcGRmID0gb3V0X3N0ZW0gKyAiLnBkZiIKICAgICAgICBkID0gb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChzdmdfcGF0aCkpCiAgICAgICAgaHRtID0gb3MucGF0aC5qb2luKGQsICJfd3JhcF9leHBvcnRfdG1wLmh0bWwiKQogICAgICAgIG9wZW4oaHRtLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKAogICAgICAgICAgICBmJzwhRE9DVFlQRSBodG1sPjxodG1sPjxoZWFkPjxtZXRhIGNoYXJzZXQ9InV0Zi04Ij48c3R5bGU+JwogICAgICAgICAgICBmJ0BwYWdle3tzaXplOntXfXB4IHtIfXB4O21hcmdpbjowfX1ib2R5e3ttYXJnaW46MDtwYWRkaW5nOjB9fScKICAgICAgICAgICAgZidpbWd7e2Rpc3BsYXk6YmxvY2s7d2lkdGg6e1d9cHg7aGVpZ2h0OntIfXB4fX08L3N0eWxlPjwvaGVhZD4nCiAgICAgICAgICAgIGYnPGJvZHk+PGltZyBzcmM9IntzdmdfdXJsfSIvPjwvYm9keT48L2h0bWw+JykKICAgICAgICB0cnk6CiAgICAgICAgICAgIHN1YnByb2Nlc3MucnVuKFticm93c2VyLCAiLS1oZWFkbGVzcyIsICItLWRpc2FibGUtZ3B1IiwgIi0tbm8tc2FuZGJveCIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAiLS1uby1wZGYtaGVhZGVyLWZvb3RlciIsIGYiLS1wcmludC10by1wZGY9e3BkZn0iLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgImZpbGU6Ly8vIiArIGh0bS5yZXBsYWNlKCJcXCIsICIvIildLCBjYXB0dXJlX291dHB1dD1UcnVlLCB0aW1lb3V0PTEyMCkKICAgICAgICBmaW5hbGx5OgogICAgICAgICAgICBpZiBvcy5wYXRoLmV4aXN0cyhodG0pOgogICAgICAgICAgICAgICAgb3MucmVtb3ZlKGh0bSkKICAgICAgICBhc3NlcnQgb3MucGF0aC5leGlzdHMocGRmKSBhbmQgb3MucGF0aC5nZXRzaXplKHBkZikgPiAxMDAwLCAiUERGIGV4cG9ydCBmYWlsZWQgb3IgZW1wdHkiCiAgICAgICAgcmVzWyJwZGYiXSA9IHBkZgogICAgcmVzWyJzdmciXSA9IHN2Z19wYXRoCiAgICByZXR1cm4gcmVzCgoKZGVmIHZlcmlmeV92ZWN0b3JfaW50ZWdyaXR5KHN2Z19wYXRoLCBhbGxvd19pbWFnZXM9MCwgbWluX3RleHRzPTEsIGZvcmJpZF9saXRlcmFscz0oKSk6CiAgICAiIiJQcm92ZSB0aGUgU1ZHIGNvbnRhaW5zIHJlYWwgdmVjdG9yIG9iamVjdHMgYW5kIGlzIE5PVCBhbiA8aW1hZ2U+LXdyYXBwZXIgZmFrZSBTVkcuCgogICAgLSBDb3VudHMgPHRleHQ+LCBnZW9tZXRyaWMgc2hhcGVzLCBhbmQgPGltYWdlPi4KICAgIC0gQXNzZXJ0cyBpbWFnZSBjb3VudCA9PSBhbGxvd19pbWFnZXMgKDAgPSAxMDAlIHB1cmUgdmVjdG9yOyBOID0gbWl4ZWQgdmVjdG9yLCBtdXN0IGRpc2Nsb3NlIHRvIHVzZXIpLgogICAgLSBGb3JiaWQtbGl0ZXJhbCBjaGVjayBzdHJpcHMgWE1MIHRhZ3MgRklSU1Qgc28gYXR0cmlidXRlIHZhbHVlcyBsaWtlICdmb250LXN0eWxlPSJpdGFsaWMiJwogICAgICBuZXZlciBmYWxzZS10cmlnZ2VyIG9uIHN1YnN0cmluZ3MgbGlrZSAndGFsaWMnLgogICAgIiIiCiAgICB0eHQgPSBvcGVuKHN2Z19wYXRoLCBlbmNvZGluZz0idXRmLTgiKS5yZWFkKCkKICAgIHJvb3QgPSBFVC5mcm9tc3RyaW5nKHR4dCkKICAgIG5zID0gIntodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2Z30iCiAgICBjb3VudHMgPSB7InRleHQiOiAwLCAic2hhcGUiOiAwLCAiaW1hZ2UiOiAwfQogICAgcHVyZV90ZXh0X2NoYXJzID0gW10KICAgIGZvciBlbCBpbiByb290Lml0ZXIoKToKICAgICAgICB0YWcgPSBlbC50YWcucmVwbGFjZShucywgIiIpCiAgICAgICAgaWYgdGFnID09ICJ0ZXh0IjoKICAgICAgICAgICAgY291bnRzWyJ0ZXh0Il0gKz0gMQogICAgICAgIGVsaWYgdGFnIGluICgicmVjdCIsICJsaW5lIiwgInBvbHlnb24iLCAicG9seWxpbmUiLCAicGF0aCIsICJjaXJjbGUiLCAiZWxsaXBzZSIpOgogICAgICAgICAgICBjb3VudHNbInNoYXBlIl0gKz0gMQogICAgICAgIGVsaWYgdGFnID09ICJpbWFnZSI6CiAgICAgICAgICAgIGNvdW50c1siaW1hZ2UiXSArPSAxCiAgICAgICAgaWYgZWwudGV4dCBhbmQgdGFnIGluICgidGV4dCIsICJ0c3BhbiIpOgogICAgICAgICAgICBwdXJlX3RleHRfY2hhcnMuYXBwZW5kKGVsLnRleHQpCiAgICBqb2luZWRfdGV4dCA9ICIgIi5qb2luKHB1cmVfdGV4dF9jaGFycykKICAgIHByb2JsZW1zID0gW10KICAgIGlmIGNvdW50c1siaW1hZ2UiXSAhPSBhbGxvd19pbWFnZXM6CiAgICAgICAgcHJvYmxlbXMuYXBwZW5kKGYiZXhwZWN0ZWQge2FsbG93X2ltYWdlc30gZW1iZWRkZWQgPGltYWdlPiwgZm91bmQge2NvdW50c1snaW1hZ2UnXX0iKQogICAgaWYgY291bnRzWyJ0ZXh0Il0gPCBtaW5fdGV4dHM6CiAgICAgICAgcHJvYmxlbXMuYXBwZW5kKGYiZXhwZWN0ZWQgPj0ge21pbl90ZXh0c30gbmF0aXZlIDx0ZXh0PiBlbGVtZW50cywgZm91bmQge2NvdW50c1sndGV4dCddfSIpCiAgICBpZiBhbGxvd19pbWFnZXMgPT0gMSBhbmQgY291bnRzWyJzaGFwZSJdIDwgMzoKICAgICAgICBwcm9ibGVtcy5hcHBlbmQoInN1c3BpY2lvdXM6IHNpbmdsZSBpbWFnZSB3aXRoIGFsbW9zdCBubyB2ZWN0b3Igc2hhcGVzIChwb3NzaWJsZSBmYWtlIHdyYXBwZXIpIikKICAgIGZvciB3IGluIGZvcmJpZF9saXRlcmFsczoKICAgICAgICBpZiB3IGluIGpvaW5lZF90ZXh0OgogICAgICAgICAgICBwcm9ibGVtcy5hcHBlbmQoZiJmb3JiaWRkZW4gbGl0ZXJhbCBpbiB0ZXh0IGNvbnRlbnQ6IHt3IXJ9IikKICAgIGlmIHByb2JsZW1zOgogICAgICAgIHJhaXNlIEFzc2VydGlvbkVycm9yKCJWZWN0b3IgaW50ZWdyaXR5IGNoZWNrIEZBSUxFRDogIiArICI7ICIuam9pbihwcm9ibGVtcykpCiAgICByZXR1cm4geyoqY291bnRzLCAiaXNfcHVyZV92ZWN0b3IiOiBjb3VudHNbImltYWdlIl0gPT0gMCwKICAgICAgICAgICAgImtpbmQiOiAicHVyZV92ZWN0b3IiIGlmIGNvdW50c1siaW1hZ2UiXSA9PSAwIGVsc2UgIm1peGVkX3ZlY3RvciJ9Cg==
+"""Reusable library for TRUE-vector SVG reconstruction (SVG 矢量重构).
+
+Core guarantee:
+- Text is emitted as native <text> with real font-family / font-weight / font-style (NEVER rasterized,
+  NEVER traced into outline paths, NEVER wrapped whole-canvas <image> fake SVG).
+- Frames, panels, capsules, arrows, lines, geometric icons are native SVG shapes.
+- Complex artwork (e.g. painted flowers) may be feather-extracted and embedded as <image>;
+  callers MUST declare this honestly as "mixed/partial vector" and pass allow_images=N to verify().
+
+Dependencies: Python stdlib + numpy + Pillow; Microsoft Edge (or Chrome) for PNG/PDF export.
+"""
+import base64
+import html
+import math
+import os
+import shutil
+import subprocess
+import xml.etree.ElementTree as ET
+
+import numpy as np
+from PIL import Image, ImageFont
+
+FONT_PATHS = {
+    (False, False): r"C:\Windows\Fonts\arial.ttf",
+    (True, False): r"C:\Windows\Fonts\arialbd.ttf",
+    (False, True): r"C:\Windows\Fonts\ariali.ttf",
+    (True, True): r"C:\Windows\Fonts\arialbi.ttf",
+}
+
+EDGE_CANDIDATES = [
+    r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
+    r"C:\Program Files\Microsoft\Edge\Application\msedge.exe",
+    r"C:\Program Files\Google\Chrome\Application\chrome.exe",
+    r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe",
+]
+
+
+def find_browser(explicit=None):
+    if explicit and os.path.exists(explicit):
+        return explicit
+    for p in EDGE_CANDIDATES:
+        if os.path.exists(p):
+            return p
+    for name in ("msedge", "chrome", "chromium"):
+        w = shutil.which(name)
+        if w:
+            return w
+    raise FileNotFoundError("No Edge/Chrome browser found for headless SVG rendering.")
+
+
+def esc(t):
+    return html.escape(str(t), quote=False)
+
+
+def extract_feather(src_img, box, out_png_path, feather=10):
+    """Crop complex artwork from a bitmap with a smooth alpha ramp on all 4 edges.
+
+    Artwork interior pixels are NEVER modified. Returns (png_path, w, h).
+    Note: the caller should pass a `box` that fully encloses the subject with clean background
+    margins so feathering only fades uniform background, never the subject itself.
+    """
+    if isinstance(src_img, (str, os.PathLike)):
+        src_img = Image.open(src_img).convert("RGB")
+    else:
+        src_img = src_img.convert("RGB")
+    crop = src_img.crop(tuple(int(v) for v in box)).convert("RGBA")
+    w, h = crop.size
+    feather = max(1, int(feather))
+    ramp_x = np.minimum(np.minimum(np.arange(w), np.arange(w)[::-1]) / feather, 1.0)
+    ramp_y = np.minimum(np.minimum(np.arange(h), np.arange(h)[::-1]) / feather, 1.0)
+    a = np.array(crop)
+    a[:, :, 3] = np.minimum(a[:, :, 3], (np.outer(ramp_y, ramp_x) * 255).astype(np.uint8))
+    os.makedirs(os.path.dirname(os.path.abspath(out_png_path)), exist_ok=True)
+    Image.fromarray(a, "RGBA").save(out_png_path)
+    return out_png_path, w, h
+
+
+class SvgCanvas:
+    """Builds self-contained SVG (embedded images are base64 data URIs) with text collision audit."""
+
+    def __init__(self, w, h, bg="#FFFFFF", font_family="Arial, Helvetica, sans-serif",
+                 font_paths=None, default_bold=True):
+        self.W, self.H = int(round(w)), int(round(h))
+        self.bg = bg
+        self.font_family = font_family
+        self.font_paths = dict(FONT_PATHS)
+        if font_paths:
+            self.font_paths.update(font_paths)
+        self.default_bold = default_bold
+        self.S = []
+        self.boxes = []           # text bounding boxes (tag, x0, y0, x1, y1)
+        self.shapes = []          # avoid-collision shape rects (tag, x0, y0, x1, y1)
+        self.expected_images = 0
+        self._fc = {}
+
+    def _font(self, sz, italic=False, bold=None):
+        b = self.default_bold if bold is None else bold
+        key = (int(round(sz)), bool(italic), bool(b))
+        if key not in self._fc:
+            fp = self.font_paths.get((bool(b), bool(italic))) or FONT_PATHS[(bool(b), bool(italic))]
+            self._fc[key] = ImageFont.truetype(fp, key[0])
+        return self._fc[key]
+
+    def text_width(self, t, sz, italic=False, bold=None):
+        bb = self._font(sz, italic, bold).getbbox(t)
+        return bb[2] - bb[0]
+
+    # ---------------- Primitives ----------------
+    def rect(self, x, y, w, h, rx=0, fill="#FFFFFF", stroke=None, sw=3, tag="", avoid_text=False):
+        st = f' stroke="{stroke}" stroke-width="{sw}"' if stroke else ""
+        self.S.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{fill}"{st}/>')
+        if avoid_text:
+            self.shapes.append((tag or "rect", (x, y, x + w, y + h)))
+
+    def circle(self, cx, cy, r, fill, stroke=None, sw=2):
+        st = f' stroke="{stroke}" stroke-width="{sw}"' if stroke else ""
+        self.S.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{fill}"{st}/>')
+
+    def line(self, x1, y1, x2, y2, col, sw=3, dash=None, cap="butt"):
+        da = f' stroke-dasharray="{dash}"' if dash else ""
+        self.S.append(f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{col}" '
+                      f'stroke-width="{sw}" stroke-linecap="{cap}"{da}/>')
+
+    def poly(self, pts, fill):
+        self.S.append('<polygon points="' + " ".join(f"{x},{y}" for x, y in pts) + f'" fill="{fill}"/>')
+
+    def arrow(self, x0, y0, x1, y1, col, lw=5, head=17, half_h=11, dashed=False, dash="15,11"):
+        """Straight arrow along any angle (horizontal/vertical/diagonal) with clean triangular head."""
+        dx, dy = x1 - x0, y1 - y0
+        L = math.hypot(dx, dy)
+        if L < 1e-6:
+            return
+        ux, uy = dx / L, dy / L
+        px, py = -uy, ux
+        bx, by = x1 - ux * head, y1 - uy * head
+        self.line(x0, y0, bx + ux * 2, by + uy * 2, col, lw, dash if dashed else None)
+        self.poly([(bx + px * half_h, by + py * half_h),
+                   (bx - px * half_h, by - py * half_h), (x1, y1)], col)
+
+    def arrow_h(self, x0, x1, y, col, dashed=False, lw=5, dash="15,11"):
+        self.arrow(x0, y, x1, y, col, lw=lw, dashed=dashed, dash=dash)
+
+    def tri_hex(self, cx, cy, r, fill, edge, inner, sw_edge=3.5, sw_inner=1.8):
+        """Triple-hexagon cluster. True top vertex = cy - 2*r, true bottom = cy + 1.5*r."""
+        centers = [(cx - 1.7320508 * r / 2, cy + 0.5 * r),
+                   (cx + 1.7320508 * r / 2, cy + 0.5 * r), (cx, cy - r)]
+        angs = (-90, -30, 30, 90, 150, 210)
+        for hx, hy in centers:
+            pts = [(hx + r * math.cos(math.radians(a)), hy + r * math.sin(math.radians(a))) for a in angs]
+            self.poly(pts, fill)
+        for hx, hy in centers:
+            for rr, col, sw in ((r, edge, sw_edge), (r * 0.74, inner, sw_inner)):
+                pts = [(hx + rr * math.cos(math.radians(a)), hy + rr * math.sin(math.radians(a)))
+                       for a in angs + (-90,)]
+                self.S.append(f'<path d="M' + " L".join(f"{x:.1f},{y:.1f}" for x, y in pts)
+                              + f'" fill="none" stroke="{col}" stroke-width="{sw}" stroke-linejoin="round"/>')
+
+    @staticmethod
+    def tri_hex_true_bounds(cx, cy_param, r):
+        top, bot = cy_param - 2 * r, cy_param + 1.5 * r
+        return {"top": top, "bottom": bot, "left": cx - 1.7320508 * r,
+                "right": cx + 1.7320508 * r, "true_center_y": (top + bot) / 2}
+
+    def vector_sun(self, cx, cy, r=25, body="#F7C331", edge="#E8A317", ray="#F4B41A"):
+        for i in range(12):
+            a = i * 2 * math.pi / 12
+            self.line(cx + (r + 7) * math.cos(a), cy + (r + 7) * math.sin(a),
+                      cx + (r + 17) * math.cos(a), cy + (r + 17) * math.sin(a), ray, 4.5)
+        self.circle(cx, cy, r, body, edge, 2)
+
+    # ---------------- Rich text (mixed italic gene + upright symbols) ----------------
+    def rich(self, x, cy, parts, anchor="middle", tag="", max_w=None, min_sz=16,
+             bold=None, font_weight=None):
+        """parts: list of (txt, italic, size, color) or (txt, italic, size, color, bold_override).
+
+        Measures REAL glyph advance via PIL font metrics before emitting <text>.
+        Automatically shrinks uniformly when max_w is given. Registers bbox for overlap audit.
+        """
+        b_default = self.default_bold if bold is None else bold
+        items = []
+        for p in parts:
+            t, it, sz, col = p[0], bool(p[1]), float(p[2]), p[3]
+            b = b_default if len(p) < 5 else bool(p[4])
+            items.append([t, it, sz, col, b])
+        if max_w:
+            def tot_w():
+                return sum(self.text_width(t, int(round(sz)), it, b) for t, it, sz, _, b in items)
+            guard = 0
+            while tot_w() > max_w and min(i[2] for i in items) > min_sz and guard < 200:
+                for it_item in items:
+                    it_item[2] -= 0.5
+                guard += 1
+        ws = [self.text_width(t, int(round(sz)), it, b) for t, it, sz, _, b in items]
+        tot = sum(ws)
+        x0 = (x - tot / 2) if anchor == "middle" else (x if anchor == "start" else x - tot)
+        max_sz = max(i[2] for i in items)
+        baseline = cy + max_sz * 0.35
+        spans = []
+        for t, it, sz, col, b in items:
+            st = ' font-style="italic"' if it else ""
+            fw = font_weight or ("bold" if b else "normal")
+            spans.append(f'<tspan font-size="{sz:.1f}" font-weight="{fw}" fill="{col}"{st}>{esc(t)}</tspan>')
+        fw_all = font_weight or ("bold" if b_default else "normal")
+        self.S.append(f'<text x="{x0:.2f}" y="{baseline:.2f}" font-family="{self.font_family}" '
+                      f'font-weight="{fw_all}">{"".join(spans)}</text>')
+        self.boxes.append((tag or f"text_{len(self.boxes)}",
+                           (x0, cy - max_sz * 0.56, x0 + tot, cy + max_sz * 0.36)))
+        return (x0, cy - max_sz * 0.56, x0 + tot, cy + max_sz * 0.36)
+
+    # ---------------- Images (ONLY for complex artwork explicitly allowed) ----------------
+    def add_image_png(self, png_path, x, y, w=None, h=None, stretch=False):
+        raw = open(png_path, "rb").read()
+        uri = "data:image/png;base64," + base64.b64encode(raw).decode("ascii")
+        im = Image.open(png_path)
+        pw, ph = im.size
+        if w is None and h is None:
+            w, h = pw, ph
+        elif w is None:
+            w = pw * h / ph
+        elif h is None:
+            h = ph * w / pw
+        par = "none" if stretch else "xMidYMid meet"
+        self.S.append(f'<image href="{uri}" x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" '
+                      f'preserveAspectRatio="{par}"/>')
+        self.expected_images += 1
+
+    def raw_svg(self, svg_fragment):
+        """Insert trusted custom vector markup (e.g. <path> from vector drawing)."""
+        self.S.append(svg_fragment)
+
+    # ---------------- Audit & export ----------------
+    def audit(self, tol=2, margin=10, raise_on_error=True):
+        errs = []
+        for i in range(len(self.boxes)):
+            t1, b1 = self.boxes[i]
+            for j in range(i + 1, len(self.boxes)):
+                t2, b2 = self.boxes[j]
+                ix = min(b1[2], b2[2]) - max(b1[0], b2[0])
+                iy = min(b1[3], b2[3]) - max(b1[1], b2[1])
+                if ix > tol and iy > tol:
+                    errs.append(f"text-text overlap: {t1} vs {t2}")
+        for t, b in self.boxes:
+            if b[0] < margin or b[2] > self.W - margin or b[1] < margin or b[3] > self.H - margin:
+                errs.append(f"out-of-canvas text: {t} {tuple(round(v,1) for v in b)}")
+            for st, sb in self.shapes:
+                ix = min(b[2], sb[2]) - max(b[0], sb[0])
+                iy = min(b[3], sb[3]) - max(b[1], sb[1])
+                if ix > tol and iy > tol:
+                    errs.append(f"text-shape overlap: {t} hits {st}")
+        if errs and raise_on_error:
+            raise RuntimeError("SVG layout audit FAILED:\n  " + "\n  ".join(errs))
+        return errs
+
+    def svg_string(self):
+        return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+                f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.W}" height="{self.H}" '
+                f'viewBox="0 0 {self.W} {self.H}">\n'
+                f'<rect width="100%" height="100%" fill="{self.bg}"/>\n'
+                + "\n".join(self.S) + "\n</svg>\n")
+
+    def save(self, svg_path, audit=True):
+        if audit:
+            self.audit(raise_on_error=True)
+        os.makedirs(os.path.dirname(os.path.abspath(svg_path)), exist_ok=True)
+        open(svg_path, "w", encoding="utf-8").write(self.svg_string())
+        return svg_path
+
+
+def render_svg(svg_path, out_stem=None, scale=2, make_pdf=True, make_png=True, browser=None):
+    """Render self-contained SVG to 2x PNG (exact size asserted) and borderless vector PDF.
+
+    PDF export preserves <text> as embedded-font text and shapes as vectors; embedded raster
+    <image> artwork stays raster (mixed vector). Returns dict of output paths.
+    """
+    browser = find_browser(browser)
+    tree = ET.parse(svg_path)
+    root = tree.getroot()
+    W = int(round(float(root.attrib["width"])))
+    H = int(round(float(root.attrib["height"])))
+    out_stem = out_stem or os.path.splitext(svg_path)[0]
+    svg_url = "file:///" + os.path.abspath(svg_path).replace("\\", "/")
+    res = {}
+    if make_png:
+        png = out_stem + ".png"
+        subprocess.run([browser, "--headless", "--disable-gpu", "--no-sandbox", "--hide-scrollbars",
+                        f"--force-device-scale-factor={scale}", f"--window-size={W},{H}",
+                        f"--screenshot={png}", svg_url], capture_output=True, timeout=120)
+        got = Image.open(png).size
+        assert got == (W * scale, H * scale), f"PNG size mismatch: got {got}, expected {(W*scale, H*scale)}"
+        res["png"] = png
+    if make_pdf:
+        pdf = out_stem + ".pdf"
+        d = os.path.dirname(os.path.abspath(svg_path))
+        htm = os.path.join(d, "_wrap_export_tmp.html")
+        open(htm, "w", encoding="utf-8").write(
+            f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>'
+            f'@page{{size:{W}px {H}px;margin:0}}body{{margin:0;padding:0}}'
+            f'img{{display:block;width:{W}px;height:{H}px}}</style></head>'
+            f'<body><img src="{svg_url}"/></body></html>')
+        try:
+            subprocess.run([browser, "--headless", "--disable-gpu", "--no-sandbox",
+                            "--no-pdf-header-footer", f"--print-to-pdf={pdf}",
+                            "file:///" + htm.replace("\\", "/")], capture_output=True, timeout=120)
+        finally:
+            if os.path.exists(htm):
+                os.remove(htm)
+        assert os.path.exists(pdf) and os.path.getsize(pdf) > 1000, "PDF export failed or empty"
+        res["pdf"] = pdf
+    res["svg"] = svg_path
+    return res
+
+
+def verify_vector_integrity(svg_path, allow_images=0, min_texts=1, forbid_literals=()):
+    """Prove the SVG contains real vector objects and is NOT an <image>-wrapper fake SVG.
+
+    - Counts <text>, geometric shapes, and <image>.
+    - Asserts image count == allow_images (0 = 100% pure vector; N = mixed vector, must disclose to user).
+    - Forbid-literal check strips XML tags FIRST so attribute values like 'font-style="italic"'
+      never false-trigger on substrings like 'talic'.
+    """
+    txt = open(svg_path, encoding="utf-8").read()
+    root = ET.fromstring(txt)
+    ns = "{http://www.w3.org/2000/svg}"
+    counts = {"text": 0, "shape": 0, "image": 0}
+    pure_text_chars = []
+    for el in root.iter():
+        tag = el.tag.replace(ns, "")
+        if tag == "text":
+            counts["text"] += 1
+        elif tag in ("rect", "line", "polygon", "polyline", "path", "circle", "ellipse"):
+            counts["shape"] += 1
+        elif tag == "image":
+            counts["image"] += 1
+        if el.text and tag in ("text", "tspan"):
+            pure_text_chars.append(el.text)
+    joined_text = " ".join(pure_text_chars)
+    problems = []
+    if counts["image"] != allow_images:
+        problems.append(f"expected {allow_images} embedded <image>, found {counts['image']}")
+    if counts["text"] < min_texts:
+        problems.append(f"expected >= {min_texts} native <text> elements, found {counts['text']}")
+    if allow_images == 1 and counts["shape"] < 3:
+        problems.append("suspicious: single image with almost no vector shapes (possible fake wrapper)")
+    for w in forbid_literals:
+        if w in joined_text:
+            problems.append(f"forbidden literal in text content: {w!r}")
+    if problems:
+        raise AssertionError("Vector integrity check FAILED: " + "; ".join(problems))
+    return {**counts, "is_pure_vector": counts["image"] == 0,
+            "kind": "pure_vector" if counts["image"] == 0 else "mixed_vector"}

@@ -1,1 +1,7 @@
-IyBDaGFuZ2Vsb2cKCiMjIDEuMC4wICgyMDI2LTEyLTI5KQoKLSDpppbmrKHlhazlvIDlj5HluIPvvJrku47lj4zpnaLmnb/lubPooYzlr7nnhafmnLrliLblm77pqozmlLblrp7ot7XkuK3mj5DngrznmoQgU1ZHIOecn+efoumHj+mHjeaehOinhOiMg+S4juW3peWFt+W6k+OAggotIOWMheWQq+S4ieaho+S6p+eJqeWIhue6p+OAgTcg5q2lIFNPUOOAgeecn+Wtl+S9k+W6pumHj+S4juWvjOaWh+acrOa3t+aOkuOAgeeisOaSni/ovrnnlYzlrqHorqHjgIHoh6rljIXlkKsgU1ZHIOS4jiBFZGdlIDJ4IFBORyAvIOaXoOi+uei3neefoumHjyBQREYg5a+85Ye644CB55+i6YeP55yf5a6e5oCn5qC46aqM44CB6L+b5YyW6Zet546v44CCCi0g6ZmEIGBzY3JpcHRzL3NlbGZ0ZXN0LnB5YCDlm57lvZLoh6rmo4DkuI7ohLHmlY/lkI7nmoTlj4zpnaLmnb/moIfmnYbohJrmnKzjgIIK
+# Changelog
+
+## 1.0.0 (2026-12-29)
+
+- 首次公开发布：从双面板平行对照机制图验收实践中提炼的 SVG 真矢量重构规范与工具库。
+- 包含三档产物分级、7 步 SOP、真字体度量与富文本混排、碰撞/边界审计、自包含 SVG 与 Edge 2x PNG / 无边距矢量 PDF 导出、矢量真实性核验、进化闭环。
+- 附 `scripts/selftest.py` 回归自检与脱敏后的双面板标杆脚本。

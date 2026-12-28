@@ -1,1 +1,71 @@
-IyB2NCDmoIfmnYbop4TmoLzlj4LmlbDooajvvIhTcGVjaWZpY2F0aW9u77yJ5LiO6Lip5Z2R5pWZ6K6t5bqTCgrmnKzmlofku7bkv53lrZjnu4/nlKjmiLfpqozmlLbnmoTlj4zpnaLmnb/lubPooYzlr7nnhafnn6Lph4/lm77nsr7noa7lj4LmlbDop4TmoLzvvIzkvZzkuLrjgIzmjIkgdjQg5ZCM5qC35pa55byP6L6T5Ye655+i6YeP5Zu+44CN55qE6YeP5YyW5Z+65YeG77yM5Lul5Y+K6L+t5Luj5rKJ5reA55qE5YW35L2T5pWZ6K6t44CCCgotLS0KCiMjIDEuIOWPjOmdouadv+agh+adhiB2NCDnsr7noa7op4TmoLzvvIjlpI3njrDln7rlh4bvvIkKLSAqKueUn+aIkOiEmuacrCoq77yaYGV4YW1wbGVzL2R1YWxfcGFuZWxfdG9nZ2xlX3Y0LnB5YAotICoq5Lqn54mp5LiJ5Lu25aWXKirvvJpgRmlndXJlX3Y0LnN2ZyAvIC5wZGYgLyAucG5nYAotICoq6YC76L6R55S75biDKirvvJpgVz0yMDAwLCBIPTExOTZg77yMYHZpZXdCb3g9IjAgMCAyMDAwIDExOTYiYO+8jOeZveW6lSBgPHJlY3Q+YOOAggotICoqUE5HIOi+k+WHuioq77yaRWRnZSBgLS1mb3JjZS1kZXZpY2Utc2NhbGUtZmFjdG9yPTIgLS13aW5kb3ctc2l6ZT0yMDAwLDExOTZgIOKGkiAqKjQwMDDDlzIzOTIgcHgqKu+8iOeyvuehruaWreiogO+8ieOAggotICoqUERGIOi+k+WHuioq77ya5Li05pe2IEhUTUwgYEBwYWdle3NpemU6MjAwMHB4IDExOTZweDttYXJnaW46MH1gICsgYC0tbm8tcGRmLWhlYWRlci1mb290ZXJgIOKGkiDml6Dovrnot53nn6Lph48gUERG77yI5ZCr5bWM5YWl5o+S55S75aSE5Li66auY5riF5L2N5Zu+77yM5YW25L2Z5YWo55+i6YeP77yJ44CCCi0gKirnn6Lph4/nnJ/lrp7mgKfmoLjpqowqKu+8mmA8dGV4dD5gID0gMjgg5Liq5Y+v57yW6L6R5paH5pys5a+56LGh77ybYDxpbWFnZT5gID0gMiDkuKrvvIjku4XkuKTlpITlpI3mnYLlhpnlrp7mj5LnlLvvvInvvJvlhbbkvZnmoYbjgIHog7blm4rjgIHlpKrpmLPjgIHlha3ovrnlvaLjgIHnrq3lpLTlnYfkuLrljp/nlJ8gU1ZHIOWHoOS9lSDihpIg5bGeKirmt7flkIjnn6Lph48qKuOAggoKIyMjIDEuMSDpnaLmnb/kuI7plZzlg4/lj4LmlbAKfCDlhYPntKAgfCDlnZDmoIcgLyDlj4LmlbAgfCDor7TmmI4gfAp8LS0tfC0tLXwtLS18Cnwg5LiK5rWF6JOd6Z2i5p2/IHwgYHJlY3QoMzYsIDIwLCAxOTI4LCA1MzAsIHJ4PTI0LCAjRThGNkZGKWAgfCB5IDIwLi41NTAgfAp8IOS4i+a1hem7hOmdouadvyB8IGByZWN0KDM2LCA2NDYsIDE5MjgsIDUzMCwgcng9MjQsICNGRkY5REEpYCB8IHkgNjQ2Li4xMTc277yI6Ze06LedIDk2cHgg57qv56m655m977yJIHwKfCDplZzlg4/lgY/np7sgfCBgRFkgPSA2MjZgIHwg5LiL5o6S5Li75rWB57q/44CB5Y+z5paH5a2X5Z2X44CB6IO25ZuK44CB5o+S55S75YWo6YOo5oyJICtEWSDlubPnp7sgfAp8IOeUu+W4g+mrmOW6puaOqOWvvCB8IGBIID0gMjAo5LiK6L656LedKSArIDUzMCArIDk2KOmXtOmalCkgKyA1MzAgKyAyMCjkuIvovrnot50pID0gMTE5NmAgfCDkuIrkuIvlpJbnlZnnmb3kuKXmoLwgMjBweCDlr7nnp7AgfAp8IOS4remXtOeureWktOW4piB8ICoq5a6M5YWo5Yig6ZmkKirvvIjml6DmuJDlj5jnrq3lpLTjgIHml6Dlj43lkJHnrq3lpLTjgIHml6DngbDlrZfms6jvvIkgfCDpl7TpmpTnuq/nqbrnmb0gfAp8IOmdouadv+WGheadoeS7tuagh+ivhiB8IOS/neeVmeWQhOmdouadv+WkqumYsyBgdmVjdG9yX3N1big0NDAsIDE5NitkeSwgMjQpYCArIOaWh+WtlyBgU1RSRVNTYO+8iDI3cHgg57KX5L2TIGAjQjg2MjAwYO+8jOS9jeS6jiBgMjQ0K2R5YO+8iSB8IOavj+mdouadv+iHquivgeadoeS7tiB8CgojIyMgMS4yIOW3puS4iuiDtuWbiuS4juW3puaPkueUuwotIOS4iuiDtuWbiu+8mmByZWN0KDcwLCAzNCwgMzYwLCA2Miwgcng9MzEsICM4RTQ0QUQpYO+8m+aWh+WtlyBgR0VORV9YYO+8iOaWnOS9kyAyOCDnmb3vvIkrIGAgYWN0aXZlYO+8iOato+S9kyAyOCDnmb3vvInvvIzkuK3lv4MgYCgyNTAsIDY1KWDjgIIKLSDkuIvog7blm4rvvJpgcmVjdCg3MCwgMzQrRFksIDQ4NiwgNjIsIHJ4PTMxLCAjRjhEQ0UyKWDvvJvmloflrZcgYEdFTkVfWCBkb3duLXJlZ3VsYXRlZGDvvIgyOHB4IGAjOTIyQjIxYO+8ie+8jOS4reW/gyBgKDMxMywgNjUrRFkpYO+8jGBtYXhfdz00NTBg44CCCi0g5o+S55S757695YyW5bWM5YWl77ya5LiK5o6S5Y6f5Zu+6KOB5qGGIGAoNTAsIDI1NSwgNDAyLCA3MDgpYCBmZWF0aGVyPTEw77yb5LiL5o6SIGAoNTAsIDEyMDAsIDQwMCwgMTY5MilgIGZlYXRoZXI9MTDvvJvmmL7npLrpq5ggYGZoPTM4MmDvvIzlrr3mjInljp/mr5TkvosgYGZ3PXB3KmZoL3BoYO+8jOaUvuWcqCBgeD01OCwgeT0xMTIrZHlg44CCCi0g5YiG57uE56CB77yaYFBhbmVsX0FgIC8gYFBhbmVsX0Jg77yINDBweCDnspfkvZMgYCMxMTExMTFg77yJ77yM5L2N5LqOIGB4PTU4K2Z3LzIsIHk9NTE2K2R5YO+8iOi3nemdouadv+W6lei+ueWiqOi/ueeVmeeZvee6piAyMHB477yJ44CCCgojIyMgMS4zIOS4u+a1gee6v++8iOWNleihjOaoquWQke+8jHljID0gMjg0ICsgZHnvvIkKLSDlhaXlj6Plrp7nur/nrq3lpLTvvJpgYXJyb3dfaCgzNjIsIDUxMiwgeWMsIGNvbCwgbHc9NilgCi0g6IqC54K5IDEg5qGG77yaYHJlY3QoNTIwLCB5Yy02NCwgMzA0LCAxMjgsIHJ4PTI0LCBib3hfYmcsIGNvbCwgMy4yKWAKICAtIOihjDHvvIhgeWMtMThg77yJ77yaYCpHRU5FX1gqYO+8iOaWnOS9kyAzOO+8iSsgYCDihpFgIC8gYCDihpNg77yIMzjvvInvvIzkuIrooYzoibIgYCM3RDNDOThgIOa3see0qyBgIzZDMzQ4M2DvvIzkuIvooYwgYCNDMDM5MkJgIOa3see6oiBgIzkyMkIyMWAKICAtIOihjDLvvIhgeWMrMjhg77yJ77yaYChTMylg77yIMzFweCDntKvvvIkvIGAoUzEvUzMvUzQpYO+8iDI3cHgg57qi77yJCi0g6Jma57q/566t5aS0IDHvvJpgYXJyb3dfaCg4MzQsIDk0NCwgeWMsIGNvbCwgZGFzaGVkPVRydWUsIGx3PTQuNSwgZGFzaD0iMTQsMTAiKWAKLSDoioLngrkgMiDmoYbvvJpgcmVjdCg5NTIsIHljLTY0LCAyNDAsIDEyOCwgcng9MjQsICIjRjhGMkZDIiDmiJYgIiNGRUY2RjciLCBjb2wsIDMpYAogIC0g6KGMMSBgQ09NUExFWGDvvIgzOHB4IOeyl+S9k++8ie+8m+ihjDIgYFtpbmZlcnJlZF1g77yIMjRweCBgIzRFNTk2NmDvvIkKLSDomZrnur/nrq3lpLQgMu+8mmBhcnJvd19oKDEyMDIsIDEzMDgsIHljLCAuLi4pYAoKIyMjIDEuNCDovpPlh7rlm77moIfkuI7lj7Pkvqfml6DmoYbmloflrZcKLSDlk4HlrZfkuInlha3ovrnlvaLvvJpgdHJpX2hleCgxNDEyLCAyOTYrZHksIHI9NDgpYO+8m+S4iue0q++8iGAjQTY2QkJFLyM2QzM0ODMvI0Q5QkNFQmDvvInvvIzkuIvnuqLvvIhgI0Q5NjQ1OS8jOTIyQjIxLyNGMkI3QjJg77yJ44CCCi0g5LiK5o6S5qCH562+5Zyo5Zu+5qCHKirkuIrmlrkqKu+8mmBQSUdNRU5UIC8gY29udGVudCAvIG1haW50YWluZWRg77yIMjdweCBgIzFDMjUzMGDvvInvvIx5ID0gYDk2IC8gMTM0IC8gMTcyYOOAggotIOS4i+aOkuagh+etvuWcqOWbvuaghyoq5LiL5pa5KirvvJpgX2Jib3QgPSAyOTYgKyBEWSArIDcyYO+8iOWbvuagh+W6lSA9IDEwMTjvvInvvIzkuInooYwgYFBJR01FTlQgLyBjb250ZW50IC8gcmVkdWNlZGDvvIgyNnB4IGAjOTIyQjIxYO+8ie+8jHkgPSBgX2Jib3QgKyAzOCAvIDcyIC8gMTA2YOOAggogIC0g5rOo77ya5LiK5LiL5qCH562+5LiA5LiK5LiA5LiL5bGeIHY0IOW9k+WJjeS/neeVmeeahOWOhuWPsuW4g+WxgO+8m+iLpeacquadpeimgeaxguS4peagvOWvueensO+8jOWPr+WwhuS4pOiAhee7n+S4gOaUvuWbvuagh+S4iuaWueaIluS4i+aWue+8jOS9humhu+WFiOWPpuWtmOaWsOeJiOmqjOivgeOAggotIOWPs+S+p+aXoOahhuWbm+ihjO+8iOi1t+eCuSB4PTE1NjjvvIxgYW5jaG9yPSJzdGFydCJg77yMeSA9IGAyMDgvMjY4LzMyMC8zNzQgKyBkeWDvvInvvJoKICAtIOS4iu+8mmBBY3RpdmUgc3dpdGNoYO+8iDM4cHjvvIkvIGBBY3RpdmF0ZXMgKlRBUkdFVF9HRU5FKmDvvIgzMnB477yMYG1heF93PTM3MmDvvIkvIGAoY2FuZGlkYXRlLCDiiYgyLjbDlylg77yIMjhweCBgIzRFNTk2NmDvvIkvIGBQSUdNRU5UIG1haW50YWluZWRg77yIMjlweO+8iQogIC0g5LiL77yaYER5c2Z1bmN0aW9uYWwgc3dpdGNoYO+8iDM0cHggYCM5MjJCMjFg77yJLyBgKkdFTkVfWCogZG93biBieSBTVFJFU1Ng77yIMzBweO+8iS8gYHZpYSBDT01QTEVYIFtpbmZlcnJlZF1g77yIMjZweCBgIzRFNTk2NmDvvIkvIGBQSUdNRU5UIHJlZHVjZWRg77yIMjlweO+8iQoKIyMjIDEuNSDoibLmnb/luLjph48KLSDpnaLmnb/lupXvvJpgVE9QX0JHPSNFOEY2RkZg44CBYEJPVF9CRz0jRkZGOURBYAotIOe0q+ezu++8mmBQVVJQTEU9IzhFNDRBRGDjgIFgUFVSUExFX0Q9IzZDMzQ4M2DjgIFgUFVSUExFX0E9IzdEM0M5OGDjgIFgUF9CT1hfQkc9I0VGRTZGNmAKLSDnuqLns7vvvJpgUkVEPSNDMDM5MkJg44CBYFJFRF9EPSM5MjJCMjFg44CBYFJFRF9TT0ZUPSNGOERDRTJg44CBYFJfQk9YX0JHPSNGQ0U4RUJgCi0g5paH5a2X77yaYERBUks9IzFDMjUzMGDjgIFgTVVURUQ9IzRFNTk2NmAKCi0tLQoKIyMgMi4g6Lip5Z2R5pWZ6K6t5LiO5bey5Zu65YyW5a+5562W5a+554Wn6KGoCgp8IOe8luWPtyB8IOi4qeWdkeeOsOWcuiB8IOagueWboCB8IOW3suWbuuWMluWvueetlu+8iOS9jee9ru+8iSB8CnwtLS18LS0tfC0tLXwtLS18CnwgTDEgfCDoo4HkvY3lm77lpKrpmLPlh7rnjrDjgIzljYrlnIblpKrpmLPjgI3jgIHnrq3lpLTmrovmrrUgfCDlh6DkvZXlm77moIfkuI3or6Xku47kvY3lm77miqAgfCBgU3ZnQ2FudmFzLnZlY3Rvcl9zdW4oKWAgLyBgYXJyb3coKWAg5Luj56CB55u055S777yI5Luj56CB57qn77yJIHwKfCBMMiB8IOaUuemdouadv+mXtOi3neWQjuS4i+aOkuaWh+Wtl+S4jeWKqOOAgeWOi+ahhuaIlumjnuWHuumdouadvyB8IOS4i+aOkuaWh+Wtl+ehrOe8lueggSBgMTA3Ni8xMTEwLzExNDRgIOiAjOacqui3n+majyBgRFlgIHwg55u45a+55Z+65YeGIGBfYmJvdCA9IDI5NitEWSs3MmAgKyDlgY/np7vvvJvlrqHorqHotornlYzmlq3oqIDvvIjku6PnoIHnuqcgYGF1ZGl0KClg77yJIHwKfCBMMyB8IEVkZ2Ug5oiq5Zu+5bqV6YOo5aSa5LiA5p2h55m96L655oiW6auY5bqm5LiN56ymIHwgYC0td2luZG93LXNpemVgIOS4jiBTVkcg6YC76L6R6auY5bqm5LiN5LiA6Ie0IHwgYHJlbmRlcl9zdmcoKWAg6Ieq5Yqo5LuOIFNWRyDor7sgVy9IIOW5tiBgYXNzZXJ0IFBORy5zaXplID09ICgyVywgMkgpYO+8iOS7o+eggee6p++8iSB8CnwgTDQgfCDmo4Dmn6UgYHRhbGljYCDml7bor6/liKTmiqXplJnvvIzlm6DkuLrlsZ7mgKfph4zlkKsgYGZvbnQtc3R5bGU9Iml0YWxpYyJgIHwg55u05o6l5a+55pW05q61IFhNTCDlrZfnrKbkuLLlgZrlrZDkuLLmkJzntKIgfCBgdmVyaWZ5X3ZlY3Rvcl9pbnRlZ3JpdHkoKWAg5Y+q5ou85o6lIGA8dGV4dD4vPHRzcGFuPmAg5paH5pys6IqC54K55qOA5p+l56aB6K+N77yI5Luj56CB57qn77yJIHwKfCBMNSB8IOaUueS6hiBTVkcg5ZCO5Yig5o6J5Li05pe2IFBORyDlr7zoh7QgU1ZHIOaJk+S4jeW8gCB8IOWklumDqOebuOWvuei3r+W+hOW8leeUqCB8IGBhZGRfaW1hZ2VfcG5nKClgIOeUqCBiYXNlNjQgZGF0YSBVUkkg5YaF5bWM77yMU1ZHIOWNleaWh+S7tuiHquWMheWQq++8iOS7o+eggee6p++8iSB8CnwgTDYgfCDlhbHlkIzovpPlhaXliIbmlK/mlrnmoYjooqvnlKjmiLflkKblhrPvvIjjgIzmnKzmrKHkv67mlLnkuI3ooYzjgI3vvIkgfCDpl7TpmpTlt6bkvqfliqDmnaHku7bog7blm4ogKyDliIblj4nlnIbngrkgKyDkuIov5LiL5YiG5pSv566t5aS077yM5bem5L6n6L+H6YeN5LiN5a+556ew44CB57q/5p2h6Zu256KO77yM56C05Z2P5p6B566A5Y+C6ICD5Zu+5q+U5L6LIHwg6K6w5YWlIGBldm9sdXRpb25fbG9nLm1kYO+8mumdnueUqOaIt+aYjuehruimgeaxguaXtu+8jOS4jeWcqOmdouadv+mXtOmameeUu+i3qOmdouadv+WIhuWPiee6v+WSjOiKgueCue+8m+S8mOWFiOe6r+eVmeeZveW5s+ihjOmdouadvyB8CnwgTDcgfCB2NCDpl7TpmpTph4zliqDnmoTlsI/ngbDlrZfooqvopoHmsYLliKDmjokgfCDlkITpnaLmnb/lt7LmnInlpKrpmLPmnaHku7bmoIfor4bvvIzpop3lpJbor7TmmI7lsZ7ph43lpI3kv6Hmga8gfCDorrDlhaUgYGV2b2x1dGlvbl9sb2cubWRgIOS4jiBTS0lMTC5tZCBTdGVwIDLvvJrmi7/kuI3lh4bnmoToo4XppbDmgKfms6jph4rlhYjkuI3liqDvvIzkv53mjIHpm7blhpfkvZkgfAp8IEw4IHwg55So5oi35ouF5b+D5pS55Yqo5q+B5o6J5ruh5oSP5pen54mI77yI44CM5LiN6KaB6KaG55uW5LmL5YmN54mI5pys44CN77yJIHwg5Y6f5Zyw5ZCM5ZCN6KaG55uW5LiN5Y+v5Zue6YCAIHwgYFNLSUxMLm1kYCBTdGVwIDDvvJrlj6blrZjniYjmnKzlj7cgKyDni6znq4vohJrmnKwgKyBzaGEyNTYg5YmN5ZCO5q+U5a+5ICsg5ZCm5Yaz54mI6L+bIGBfYmFja3VwXypgIOS4jeWIoCB8CnwgTDkgfCDjgIzlsIHoo4UgU1ZH44CN44CM5o+P5pG5IFNWR+OAjeiiq+ivr+iupOS4uuaIlua3t+a3huS4uuecn+efoumHjyB8IOWPquaUueWQjue8gOaIluWFqOWbvui9rOi3r+W+hOS4jea7oei2s+OAjOaWh+Wtl+WPr+e8lui+keeahOecn+efoumHj+OAjSB8IGBTS0lMTC5tZGAg56ysIDEg6IqC5LiJ5qGj5a6a5LmJICsgYHZlcmlmeV92ZWN0b3JfaW50ZWdyaXR5KClgIOe7n+iuoSBgPHRleHQ+YC9gPGltYWdlPmAg5bm25aaC5a6e5aOw5piO57qvL+a3t+WQiOefoumHjyB8CnwgTDEwIHwg5L2N5Zu+5LiKIFBJTCDmk6blrZflj43lpI0gNiDova7kuqfnlJ/oibLlnZcv5pat5qGGIHwg5L2N5Zu+5L+u6KGl5LiN5Y+v5pS25pWbIHwg5Yeh5raJ5Y+K5pS554mI5byP44CB5o2i5paH5a2X44CB5pS+5aSn5a2X5Y+35oiW6L2s55+i6YeP77yM55u05o6l6LWwIFNWRyDnn6Lph4/ph43mnoTvvIzkuI3lnKjkvY3lm77kuIrmiZPooaXkuIEgfAo=
+# v4 标杆规格参数表（Specification）与踩坑教训库
+
+本文件保存经用户验收的双面板平行对照矢量图精确参数规格，作为「按 v4 同样方式输出矢量图」的量化基准，以及迭代沉淀的具体教训。
+
+---
+
+## 1. 双面板标杆 v4 精确规格（复现基准）
+- **生成脚本**：`examples/dual_panel_toggle_v4.py`
+- **产物三件套**：`Figure_v4.svg / .pdf / .png`
+- **逻辑画布**：`W=2000, H=1196`，`viewBox="0 0 2000 1196"`，白底 `<rect>`。
+- **PNG 输出**：Edge `--force-device-scale-factor=2 --window-size=2000,1196` → **4000×2392 px**（精确断言）。
+- **PDF 输出**：临时 HTML `@page{size:2000px 1196px;margin:0}` + `--no-pdf-header-footer` → 无边距矢量 PDF（含嵌入插画处为高清位图，其余全矢量）。
+- **矢量真实性核验**：`<text>` = 28 个可编辑文本对象；`<image>` = 2 个（仅两处复杂写实插画）；其余框、胶囊、太阳、六边形、箭头均为原生 SVG 几何 → 属**混合矢量**。
+
+### 1.1 面板与镜像参数
+| 元素 | 坐标 / 参数 | 说明 |
+|---|---|---|
+| 上浅蓝面板 | `rect(36, 20, 1928, 530, rx=24, #E8F6FF)` | y 20..550 |
+| 下浅黄面板 | `rect(36, 646, 1928, 530, rx=24, #FFF9DA)` | y 646..1176（间距 96px 纯空白） |
+| 镜像偏移 | `DY = 626` | 下排主流线、右文字块、胶囊、插画全部按 +DY 平移 |
+| 画布高度推导 | `H = 20(上边距) + 530 + 96(间隔) + 530 + 20(下边距) = 1196` | 上下外留白严格 20px 对称 |
+| 中间箭头带 | **完全删除**（无渐变箭头、无反向箭头、无灰字注） | 间隔纯空白 |
+| 面板内条件标识 | 保留各面板太阳 `vector_sun(440, 196+dy, 24)` + 文字 `STRESS`（27px 粗体 `#B86200`，位于 `244+dy`） | 每面板自证条件 |
+
+### 1.2 左上胶囊与左插画
+- 上胶囊：`rect(70, 34, 360, 62, rx=31, #8E44AD)`；文字 `GENE_X`（斜体 28 白）+ ` active`（正体 28 白），中心 `(250, 65)`。
+- 下胶囊：`rect(70, 34+DY, 486, 62, rx=31, #F8DCE2)`；文字 `GENE_X down-regulated`（28px `#922B21`），中心 `(313, 65+DY)`，`max_w=450`。
+- 插画羽化嵌入：上排原图裁框 `(50, 255, 402, 708)` feather=10；下排 `(50, 1200, 400, 1692)` feather=10；显示高 `fh=382`，宽按原比例 `fw=pw*fh/ph`，放在 `x=58, y=112+dy`。
+- 分组码：`Panel_A` / `Panel_B`（40px 粗体 `#111111`），位于 `x=58+fw/2, y=516+dy`（距面板底边墨迹留白约 20px）。
+
+### 1.3 主流线（单行横向，yc = 284 + dy）
+- 入口实线箭头：`arrow_h(362, 512, yc, col, lw=6)`
+- 节点 1 框：`rect(520, yc-64, 304, 128, rx=24, box_bg, col, 3.2)`
+  - 行1（`yc-18`）：`*GENE_X*`（斜体 38）+ ` ↑` / ` ↓`（38），上行色 `#7D3C98` 深紫 `#6C3483`，下行 `#C0392B` 深红 `#922B21`
+  - 行2（`yc+28`）：`(S3)`（31px 紫）/ `(S1/S3/S4)`（27px 红）
+- 虚线箭头 1：`arrow_h(834, 944, yc, col, dashed=True, lw=4.5, dash="14,10")`
+- 节点 2 框：`rect(952, yc-64, 240, 128, rx=24, "#F8F2FC" 或 "#FEF6F7", col, 3)`
+  - 行1 `COMPLEX`（38px 粗体）；行2 `[inferred]`（24px `#4E5966`）
+- 虚线箭头 2：`arrow_h(1202, 1308, yc, ...)`
+
+### 1.4 输出图标与右侧无框文字
+- 品字三六边形：`tri_hex(1412, 296+dy, r=48)`；上紫（`#A66BBE/#6C3483/#D9BCEB`），下红（`#D96459/#922B21/#F2B7B2`）。
+- 上排标签在图标**上方**：`PIGMENT / content / maintained`（27px `#1C2530`），y = `96 / 134 / 172`。
+- 下排标签在图标**下方**：`_bbot = 296 + DY + 72`（图标底 = 1018），三行 `PIGMENT / content / reduced`（26px `#922B21`），y = `_bbot + 38 / 72 / 106`。
+  - 注：上下标签一上一下属 v4 当前保留的历史布局；若未来要求严格对称，可将两者统一放图标上方或下方，但须先另存新版验证。
+- 右侧无框四行（起点 x=1568，`anchor="start"`，y = `208/268/320/374 + dy`）：
+  - 上：`Active switch`（38px）/ `Activates *TARGET_GENE*`（32px，`max_w=372`）/ `(candidate, ≈2.6×)`（28px `#4E5966`）/ `PIGMENT maintained`（29px）
+  - 下：`Dysfunctional switch`（34px `#922B21`）/ `*GENE_X* down by STRESS`（30px）/ `via COMPLEX [inferred]`（26px `#4E5966`）/ `PIGMENT reduced`（29px）
+
+### 1.5 色板常量
+- 面板底：`TOP_BG=#E8F6FF`、`BOT_BG=#FFF9DA`
+- 紫系：`PURPLE=#8E44AD`、`PURPLE_D=#6C3483`、`PURPLE_A=#7D3C98`、`P_BOX_BG=#EFE6F6`
+- 红系：`RED=#C0392B`、`RED_D=#922B21`、`RED_SOFT=#F8DCE2`、`R_BOX_BG=#FCE8EB`
+- 文字：`DARK=#1C2530`、`MUTED=#4E5966`
+
+---
+
+## 2. 踩坑教训与已固化对策对照表
+
+| 编号 | 踩坑现场 | 根因 | 已固化对策（位置） |
+|---|---|---|---|
+| L1 | 裁位图太阳出现「半圆太阳」、箭头残段 | 几何图标不该从位图抠 | `SvgCanvas.vector_sun()` / `arrow()` 代码直画（代码级） |
+| L2 | 改面板间距后下排文字不动、压框或飞出面板 | 下排文字硬编码 `1076/1110/1144` 而未跟随 `DY` | 相对基准 `_bbot = 296+DY+72` + 偏移；审计越界断言（代码级 `audit()`） |
+| L3 | Edge 截图底部多一条白边或高度不符 | `--window-size` 与 SVG 逻辑高度不一致 | `render_svg()` 自动从 SVG 读 W/H 并 `assert PNG.size == (2W, 2H)`（代码级） |
+| L4 | 检查 `talic` 时误判报错，因为属性里含 `font-style="italic"` | 直接对整段 XML 字符串做子串搜索 | `verify_vector_integrity()` 只拼接 `<text>/<tspan>` 文本节点检查禁词（代码级） |
+| L5 | 改了 SVG 后删掉临时 PNG 导致 SVG 打不开 | 外部相对路径引用 | `add_image_png()` 用 base64 data URI 内嵌，SVG 单文件自包含（代码级） |
+| L6 | 共同输入分支方案被用户否决（「本次修改不行」） | 间隔左侧加条件胶囊 + 分叉圆点 + 上/下分支箭头，左侧过重不对称、线条零碎，破坏极简参考图比例 | 记入 `evolution_log.md`：非用户明确要求时，不在面板间隙画跨面板分叉线和节点；优先纯留白平行面板 |
+| L7 | v4 间隔里加的小灰字被要求删掉 | 各面板已有太阳条件标识，额外说明属重复信息 | 记入 `evolution_log.md` 与 SKILL.md Step 2：拿不准的装饰性注释先不加，保持零冗余 |
+| L8 | 用户担心改动毁掉满意旧版（「不要覆盖之前版本」） | 原地同名覆盖不可回退 | `SKILL.md` Step 0：另存版本号 + 独立脚本 + sha256 前后比对 + 否决版进 `_backup_*` 不删 |
+| L9 | 「封装 SVG」「描摹 SVG」被误认为或混淆为真矢量 | 只改后缀或全图转路径不满足「文字可编辑的真矢量」 | `SKILL.md` 第 1 节三档定义 + `verify_vector_integrity()` 统计 `<text>`/`<image>` 并如实声明纯/混合矢量 |
+| L10 | 位图上 PIL 擦字反复 6 轮产生色块/断框 | 位图修补不可收敛 | 凡涉及改版式、换文字、放大字号或转矢量，直接走 SVG 矢量重构，不在位图上打补丁 |

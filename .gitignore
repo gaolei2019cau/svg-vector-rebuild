@@ -1,1 +1,6 @@
-X19weWNhY2hlX18vCioucHljCmlucHV0LwpvdXRwdXQvCiouZWdnLWluZm8vCi5EU19TdG9yZQo=
+__pycache__/
+*.pyc
+input/
+output/
+*.egg-info/
+.DS_Store
