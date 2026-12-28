@@ -14,16 +14,30 @@
 | 矢量真实性核验 | 统计 `<text>` / `<shape>` / `<image>` 数量并拦截假矢量，仅检查文本节点禁词 |
 | 进化闭环 | `evolution_log.md` 记录用户偏好与否决原因，稳定结论升级进 `SKILL.md` 与 `scripts/`，代码改动须过 `selftest.py` |
 
-## 安装
+## 安装与跨 Agent 兼容
 
-WorkBuddy / Claude Code 等支持 Agent Skills 的平台，将本目录放入技能目录即可：
+本技能遵循 **Agent Skills 开放标准**（`SKILL.md` + YAML frontmatter `name`/`description`），一份目录即可被国内外主流 Agent 直接发现，无需针对单个宿主改造。把整个 `svg-vector-rebuild/` 目录复制到对应技能目录，然后**新开会话**即可自动加载。
 
-```
-~/.workbuddy/skills/svg-vector-rebuild/
-~/.claude/skills/svg-vector-rebuild/
-```
+| Agent / 宿主 | 用户级（全局） | 项目级 |
+|---|---|---|
+| WorkBuddy | `~/.workbuddy/skills/` | `.workbuddy/skills/` |
+| Claude Code | `~/.claude/skills/` | `.claude/skills/` |
+| OpenAI Codex CLI | `~/.codex/skills/` | `.codex/skills/` |
+| Google Antigravity（反重力） | `~/.gemini/config/skills/`（旧版 `~/.gemini/antigravity/skills/`） | `.agent/skills/` |
+| DeepSeek Harness（DSH） | `~/.dsh/skills/`（或 `$DSH_HOME/skills/`） | `.dsh/skills/`、`.agents/skills/` |
+| 豆包（Doubao） | 技能市场导入 ZIP（压缩包根目录直接含 `SKILL.md`）；桌面版亦可用 `%LOCALAPPDATA%/Doubao/User Data/Default/.doubao/agent_mode/workspace/.user_skills/` | 插件包内 `skills/<name>/SKILL.md` |
+| 千问 Qwen Code | `~/.qwen/skills/` | `.qwen/skills/` |
+| GLM / ZCode | `~/.zcode/skills/` 或 `~/.agents/skills/` | `.zcode/skills/` 或 `.agents/skills/` |
+| Cursor | `~/.cursor/skills/` | `.cursor/skills/` |
+| Gemini CLI | `~/.gemini/skills/` | `.gemini/skills/` |
+| GitHub Copilot | `~/.copilot/skills/` | `.github/skills/` |
+| Trae / CodeBuddy | `~/.trae/skills/`（CN `~/.trae-cn/skills/`）、`~/.codebuddy/skills/` | `.trae/skills/`、`.codebuddy/skills/` |
+| 通用兜底（多宿主共用） | `~/.agents/skills/` | `.agents/skills/` |
 
-或从 SkillHub 安装（上架后）：`skillhub install svg-vector-rebuild`。
+说明：
+- 部分宿主（Antigravity、OpenCode、DeepSeek Harness）要求 frontmatter 必须含 `name:`，本技能已满足；目录名须与 `name`（`svg-vector-rebuild`）一致。
+- 同一技能不要在用户级与项目级同时留副本，项目级优先级更高，旧副本会掩盖新版。
+- 也可通过 SkillHub 安装（上架后）：`skillhub install svg-vector-rebuild`；或使用 `npx skills` / `openskills` 等通用技能安装器指向本仓库（具体参数以对应工具文档为准）。
 
 ## 快速使用
 
